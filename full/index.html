@@ -737,6 +737,7 @@
 .ms-menu-art{width:64px; height:64px; object-fit:cover; border-radius:14px; flex:none; box-shadow:0 2px 8px rgba(20,60,120,.18);}
 
 #go-dotted{background:#FFE4F1; border-color:#FF2E88;}
+#go-math{background:#E8F8FF; border-color:#00A8FF;}
 .back{min-height:40px; padding:10px 8px;}
 .controls button{min-height:40px;}
 .scores-row button{min-height:40px;}
@@ -915,6 +916,116 @@
 #scr-dotted .letter-keys .lkey:nth-child(5n+3){background:linear-gradient(180deg,#00E676,#00A8FF);color:#14213D;}
 #scr-dotted .letter-keys .lkey:nth-child(5n+4){background:linear-gradient(180deg,#00D4FF,#00A8FF);color:#14213D;}
 #scr-dotted .letter-keys .lkey:nth-child(5n+5){background:linear-gradient(180deg,#C084FC,#7B2FF7);color:#fff;}
+/* DOTTED MIND GAMEPLAY TIGHT (2026-12-08, Bryan): cut the top space — hub header + footer hidden while Dotted Mind gameplay is showing, Music pill hidden, back link slim, tight rows; smaller answer pad; level 1-10 row removed (the level you're on stays in the Level line). Scoped to body.dt-game-tight / #scr-dotted. */
+body.dt-game-tight>header{display:none !important;}
+body.dt-game-tight>footer{display:none !important;}
+body.dt-game-tight{background:#000000 !important;padding-top:8px;padding-bottom:8px;}
+body.dt-game-tight #scr-dotted{padding-top:0;}
+body.dt-game-tight #scr-dotted>.ms-music-btn{display:none !important;}
+body.dt-game-tight #scr-dotted .back{min-height:0;padding:2px 0;margin-bottom:2px;}
+body.dt-game-tight #scr-dotted #dt-gameWrap{padding:4px 8px 10px;}
+body.dt-game-tight #scr-dotted .gtitle{margin:0 0 2px;font-size:20px;}
+body.dt-game-tight #scr-dotted .dt-panel{padding:6px;}
+body.dt-game-tight #scr-dotted .dt-level-line{margin:0 0 4px;}
+body.dt-game-tight #scr-dotted #dt-startBtn{margin:0 0 4px;padding:12px 34px;}
+body.dt-game-tight #scr-dotted .dt-status{margin:4px 0 2px;}
+body.dt-game-tight #scr-dotted .dt-q{margin:6px 0 4px;}
+body.dt-game-tight #scr-dotted .dt-actions{margin-top:6px;}
+body.dt-game-tight #scr-dotted .ms-namerow{margin:6px 0 2px;}
+body.dt-game-tight #scr-dotted #dt-scoresBtn{margin-top:6px;}
+  /* SWIPE MATH GAMEPLAY TIGHT (2026-12-09, merged with the all-games tightening): hub header + footer hidden while Swipe Math gameplay is showing, Music pill hidden, back link slim. Scoped to body.sw-game-tight / #scr-math. */
+  body.sw-game-tight>header{display:none !important;}
+  body.sw-game-tight>footer{display:none !important;}
+  body.sw-game-tight{background:#000000 !important;padding-top:8px;padding-bottom:8px;}
+  body.sw-game-tight #scr-math{padding-top:0;}
+  body.sw-game-tight #scr-math>.ms-music-btn{display:none !important;}
+  body.sw-game-tight #scr-math .back{min-height:0;padding:2px 0;margin-bottom:2px;}
+  body.sw-game-tight #scr-math #sw-gameWrap{padding:4px 8px 10px;}
+  body.sw-game-tight #scr-math .gtitle{margin:0 0 2px;font-size:20px;}
+
+/* Level 1-10 row removed — the level you're on stays in the Level line above. */
+#scr-dotted #dt-levelRow{display:none !important;}
+/* 2026-12-08 (Bryan): Name row, Letters and Top 10 out of the gameplay — the answer screen ends at Check/Reset. Scores still save under the shared player name (msName). */
+#scr-dotted .ms-namerow{display:none !important;}
+#scr-dotted #nm-dotted-keys{display:none !important;}
+#scr-dotted #dt-scoresBtn{display:none !important;}
+/* GAMEPLAY TIGHT — ALL GAMES (2026-12-08, Bryan): same treatment as Dotted Mind. Top: hub header/footer + Music hidden in gameplay, back link slim, tight rows. Name/Letters/Top-10 and level selectors out of gameplay (the level you're on stays). Answer pads a touch smaller. */
+/* --- Card Match: top already tight via cm-full-game; name/scores out --- */
+#scr-cards #nm-cards-field{display:none !important;}
+#scr-cards #nm-cards-letters{display:none !important;}
+#scr-cards #nm-cards-keys{display:none !important;}
+#scr-cards #scoresBtn{display:none !important;}
+/* --- Number Flash: top already tight via nf-game-tight; level picker, name, Music, scores out --- */
+#scr-numbers .ms-namerow{display:none !important;}
+#scr-numbers .letter-keys{display:none !important;}
+#scr-numbers #num-level-picker{display:none !important;}
+#scr-numbers #num-scores{display:none !important;}
+/* --- Picture Flash: top tight in gameplay --- */
+body.pf-game-tight>header{display:none !important;}
+body.pf-game-tight>footer{display:none !important;}
+body.pf-game-tight{background:#000000 !important;padding-top:8px;padding-bottom:8px;}
+body.pf-game-tight #scr-pictures{padding-top:0;}
+body.pf-game-tight #scr-pictures>.ms-music-btn{display:none !important;}
+body.pf-game-tight #scr-pictures#scr-pictures .back{height:auto;min-height:0;padding:2px 0;margin-bottom:2px;background:transparent;border:0;box-shadow:none;color:#7DD7FF;font-size:14px;text-align:left;}
+#scr-pictures #nm-pictures-field{display:none !important;}
+#scr-pictures #nm-pictures-letters{display:none !important;}
+#scr-pictures #nm-pictures-keys{display:none !important;}
+#scr-pictures #pic-levels{display:none !important;}
+#scr-pictures #pic-scores{display:none !important;}
+/* --- Opus Focus: top tight in gameplay; setup level picker stays (pre-game choice, not in-round) --- */
+body.op-game-tight>header{display:none !important;}
+body.op-game-tight>footer{display:none !important;}
+body.op-game-tight{background:#000000 !important;padding-top:8px;padding-bottom:8px;}
+body.op-game-tight #scr-opus{padding-top:0;}
+body.op-game-tight #scr-opus>.ms-music-btn{display:none !important;}
+body.op-game-tight #scr-opus .back{min-height:0;padding:2px 0;margin-bottom:2px;}
+#scr-opus .ms-namerow{display:none !important;}
+#scr-opus .letter-keys{display:none !important;}
+#scr-opus #opus-scores{display:none !important;}
+#scr-opus #opus-pad button{height:40px;min-height:40px;}
+/* --- Numeral Block: top tight via nb-full-game; name/scores out; level picker stays (arrows + current level only) --- */
+body.nb-full-game>header{display:none !important;}
+body.nb-full-game>footer{display:none !important;}
+body.nb-full-game{padding-top:8px !important;}
+#scr-numeral #nm-numeral-field{display:none !important;}
+#scr-numeral #nm-numeral-letters{display:none !important;}
+#scr-numeral #nm-numeral-keys{display:none !important;}
+#scr-numeral #nb-scores{display:none !important;}
+#scr-numeral #nb-pad button{height:40px !important;min-height:40px !important;}
+/* --- Find the Sequence: top tight in gameplay --- */
+body.seq-game-tight>header{display:none !important;}
+body.seq-game-tight>footer{display:none !important;}
+body.seq-game-tight{background:#000000 !important;padding-top:8px;padding-bottom:8px;}
+body.seq-game-tight #scr-sequence{padding-top:0;}
+body.seq-game-tight #scr-sequence>.ms-music-btn{display:none !important;}
+body.seq-game-tight #scr-sequence .back{min-height:0;padding:2px 0;margin-bottom:2px;}
+#scr-sequence .ms-namerow{display:none !important;}
+#scr-sequence .letter-keys{display:none !important;}
+#scr-sequence #seq-scoresBtn{display:none !important;}
+#scr-sequence #seq-keypad button{height:40px;min-height:40px;}
+/* QA 2026-12-08: .unlock-box/.bar-wrap are width:min(94vw,430px) but sit inside narrower containers (e.g. #pf-game is 323px) — they stuck out to x=393 and caused horizontal overflow. Cap at the container width. */
+.unlock-box,.bar-wrap{width:min(94vw,430px,100%) !important;}
+/* QA 2026-12-08: the bright-commercial restyle paints Sequence text dark navy (#14213D) for light backgrounds, but gameplay is black — feedback/clock/explain were unreadable (contrast 1.31). Restore light text in gameplay. */
+body.seq-game-tight #scr-sequence .seq-level{color:#7DD7FF !important;}
+body.seq-game-tight #scr-sequence .seq-status{color:#FFFFFF !important;}
+body.seq-game-tight #scr-sequence #seq-feedback{color:#FFFFFF !important;}
+body.seq-game-tight #scr-sequence #seq-explain{color:#E3C6FF !important;}
+/* QA 2026-12-08 (round 2): more light-theme text on black gameplay. The Opus and
+   Sequence game titles (h2) are dark navy (#14213D) in gameplay; the bold "Level N"
+   in the Picture Flash stage label is dark too (.stats b beats the dark-theme rule
+   — same issue Cards fixed with a gameplay override). */
+body.op-game-tight #scr-opus h2{color:#FFFFFF !important;}
+body.seq-game-tight #scr-sequence h2{color:#FFFFFF !important;}
+body.pf-game-tight #scr-pictures #pic-stage-label b{color:#FFFFFF !important;}
+/* QA 2026-12-08 (round 3): the .howto instruction lines in Opus, Numeral Block and
+   Sequence use the muted light-theme slate (#46607F, ratio 3.24 on black — readable
+   but dim). Cards and Dotted already override theirs to white/light; match them. */
+body.op-game-tight #scr-opus .howto{color:#FFFFFF !important;}
+body.nb-full-game #scr-numeral .howto{color:#FFFFFF !important;}
+body.seq-game-tight #scr-sequence .howto{color:#FFFFFF !important;}
+/* Answer pad a touch smaller so the whole answer screen fits. */
+#scr-dotted .dt-pad{gap:6px;margin:6px auto;max-width:280px;}
+#scr-dotted .dt-pad button{height:50px;font-size:22px;}
 
 
 /* ===== V3 FIX (review only - presentation, no logic) ===== */
@@ -1695,6 +1806,38 @@ body.nf-cover-full #scr-numbers:not(.showing-game)>.ms-music-btn{flex:1 1 0 !imp
 body.nf-cover-full #scr-numbers:not(.showing-game)>#nf-cover{flex:1 1 100% !important;width:100% !important;display:block !important;margin-top:6px !important;}
 body.nf-cover-full #scr-numbers:not(.showing-game)>#nf-game{display:none !important;}
 
+/* ===== COVER-FULL: DOTTED MIND / OPUS FOCUS / FIND THE SEQUENCE (2026-12-08, Bryan) — the SAME header-hide the four approved covers already have (cm/pf/nb/nf-cover-full). Hub header + footer hidden on cover only; "← All games" + Music stay in one slim row; cover cards untouched. Scoped to body.X-cover-full; home menu untouched. ===== */
+body.dt-cover-full{margin:0 !important;padding:0 !important;display:block !important;background:linear-gradient(180deg,#79CDFF,#E8F8FF) !important;background-image:linear-gradient(180deg,#79CDFF,#E8F8FF) !important;min-height:100dvh !important;color:#14213D !important;}
+body.dt-cover-full>header{display:none !important;}
+body.dt-cover-full>footer{display:none !important;}
+body.dt-cover-full #scr-dotted:not(.showing-game){display:flex !important;flex-direction:row !important;flex-wrap:wrap !important;align-items:flex-start !important;align-content:flex-start !important;width:100% !important;max-width:none !important;margin:0 !important;padding:6px 8px 0 !important;min-height:100dvh !important;background:linear-gradient(180deg,#79CDFF,#E8F8FF) !important;background-image:linear-gradient(180deg,#79CDFF,#E8F8FF) !important;color:#14213D !important;box-sizing:border-box !important;overflow-x:hidden !important;}
+body.dt-cover-full #scr-dotted:not(.showing-game)>button.back[data-back]{flex:1 1 0 !important;min-width:0 !important;align-self:auto !important;height:38px !important;margin:0 4px 6px 0 !important;padding:0 8px !important;font-size:14px !important;}
+body.dt-cover-full #scr-dotted:not(.showing-game)>.ms-music-btn{flex:1 1 0 !important;min-width:0 !important;height:38px !important;min-height:38px !important;margin:0 0 6px 4px !important;padding:0 8px !important;font-size:14px !important;display:flex !important;align-items:center !important;justify-content:center !important;}
+body.dt-cover-full #scr-dotted:not(.showing-game)>#dt-cover{flex:1 1 100% !important;width:100% !important;display:block !important;margin-top:6px !important;}
+
+body.sw-cover-full{margin:0 !important;padding:0 !important;display:block !important;background:linear-gradient(180deg,#79CDFF,#E8F8FF) !important;background-image:linear-gradient(180deg,#79CDFF,#E8F8FF) !important;min-height:100dvh !important;color:#14213D !important;}
+body.sw-cover-full>header{display:none !important;}
+body.sw-cover-full>footer{display:none !important;}
+body.sw-cover-full #scr-math:not(.showing-game){display:flex !important;flex-direction:row !important;flex-wrap:wrap !important;align-items:flex-start !important;align-content:flex-start !important;width:100% !important;max-width:none !important;margin:0 !important;padding:6px 8px 0 !important;min-height:100dvh !important;background:linear-gradient(180deg,#79CDFF,#E8F8FF) !important;background-image:linear-gradient(180deg,#79CDFF,#E8F8FF) !important;color:#14213D !important;box-sizing:border-box !important;overflow-x:hidden !important;}
+body.sw-cover-full #scr-math:not(.showing-game)>button.back[data-back]{flex:1 1 0 !important;min-width:0 !important;align-self:auto !important;height:38px !important;margin:0 4px 6px 0 !important;padding:0 8px !important;font-size:14px !important;}
+body.sw-cover-full #scr-math:not(.showing-game)>.ms-music-btn{flex:1 1 0 !important;min-width:0 !important;height:38px !important;min-height:38px !important;margin:0 0 6px 4px !important;padding:0 8px !important;font-size:14px !important;display:flex !important;align-items:center !important;justify-content:center !important;}
+body.sw-cover-full #scr-math:not(.showing-game)>#sw-cover{flex:1 1 100% !important;width:100% !important;display:block !important;margin-top:6px !important;}
+body.op-cover-full{margin:0 !important;padding:0 !important;display:block !important;background:linear-gradient(180deg,#79CDFF,#E8F8FF) !important;background-image:linear-gradient(180deg,#79CDFF,#E8F8FF) !important;min-height:100dvh !important;color:#14213D !important;}
+body.op-cover-full>header{display:none !important;}
+body.op-cover-full>footer{display:none !important;}
+body.op-cover-full #scr-opus:not(.showing-game){display:flex !important;flex-direction:row !important;flex-wrap:wrap !important;align-items:flex-start !important;align-content:flex-start !important;width:100% !important;max-width:none !important;margin:0 !important;padding:6px 8px 0 !important;min-height:100dvh !important;background:linear-gradient(180deg,#79CDFF,#E8F8FF) !important;background-image:linear-gradient(180deg,#79CDFF,#E8F8FF) !important;color:#14213D !important;box-sizing:border-box !important;overflow-x:hidden !important;}
+body.op-cover-full #scr-opus:not(.showing-game)>button.back[data-back]{flex:1 1 0 !important;min-width:0 !important;align-self:auto !important;height:38px !important;margin:0 4px 6px 0 !important;padding:0 8px !important;font-size:14px !important;}
+body.op-cover-full #scr-opus:not(.showing-game)>.ms-music-btn{flex:1 1 0 !important;min-width:0 !important;height:38px !important;min-height:38px !important;margin:0 0 6px 4px !important;padding:0 8px !important;font-size:14px !important;display:flex !important;align-items:center !important;justify-content:center !important;}
+body.op-cover-full #scr-opus:not(.showing-game)>#op-cover{flex:1 1 100% !important;width:100% !important;display:block !important;margin-top:6px !important;}
+body.seq-cover-full{margin:0 !important;padding:0 !important;display:block !important;background:linear-gradient(180deg,#79CDFF,#E8F8FF) !important;background-image:linear-gradient(180deg,#79CDFF,#E8F8FF) !important;min-height:100dvh !important;color:#14213D !important;}
+body.seq-cover-full>header{display:none !important;}
+body.seq-cover-full>footer{display:none !important;}
+body.seq-cover-full #scr-sequence:not(.showing-game){display:flex !important;flex-direction:row !important;flex-wrap:wrap !important;align-items:flex-start !important;align-content:flex-start !important;width:100% !important;max-width:none !important;margin:0 !important;padding:6px 8px 0 !important;min-height:100dvh !important;background:linear-gradient(180deg,#79CDFF,#E8F8FF) !important;background-image:linear-gradient(180deg,#79CDFF,#E8F8FF) !important;color:#14213D !important;box-sizing:border-box !important;overflow-x:hidden !important;}
+body.seq-cover-full #scr-sequence:not(.showing-game)>button.back[data-back]{flex:1 1 0 !important;min-width:0 !important;align-self:auto !important;height:38px !important;margin:0 4px 6px 0 !important;padding:0 8px !important;font-size:14px !important;}
+body.seq-cover-full #scr-sequence:not(.showing-game)>.ms-music-btn{flex:1 1 0 !important;min-width:0 !important;height:38px !important;min-height:38px !important;margin:0 0 6px 4px !important;padding:0 8px !important;font-size:14px !important;display:flex !important;align-items:center !important;justify-content:center !important;}
+body.seq-cover-full #scr-sequence:not(.showing-game)>#seq-cover{flex:1 1 100% !important;width:100% !important;display:block !important;margin-top:6px !important;}
+
+
 /* ===== NUMBER FLASH CANDY NUMBERS (2026-11-14) — every number in Number Flash gameplay candy colored. Scoped to #scr-numbers only; other games untouched. ===== */
 /* Level dropdown (2026-11-14): the 16-button grid is gone — levels live in one dropdown row. Every level digit is full-strength candy; locked levels show a lock, done levels a check, never a faded digit. */
 #scr-numbers #num-level-picker{margin:6px 0 4px;}
@@ -1828,6 +1971,93 @@ body.nf-game-tight{background:#000000 !important;padding-top:10px;padding-bottom
     color:#fff;font-size:20px;font-weight:800;padding:14px 34px;border:0;border-radius:999px;cursor:pointer;
     box-shadow:0 0 18px rgba(255,46,136,.55);text-shadow:0 1px 2px rgba(0,0,0,.45);}
   #dt-cover .cover-note{font-size:13px;color:#A79ED1;margin:12px 0 0;}
+  /* ---- Swipe Math cover (mirrors #dt-cover; black card, gold border) ---- */
+  #sw-cover{width:100%;max-width:520px;border-radius:20px;overflow:hidden;text-align:center;
+    background:#000000;border:2px solid #FFD500;
+    box-shadow:0 0 24px rgba(255,46,136,.45),0 0 12px rgba(0,168,255,.35);
+    padding:26px 16px 22px;margin:8px auto;}
+  #sw-cover .sw-cover-arena{width:150px;height:150px;margin:2px auto 10px;border-radius:16px;overflow:hidden;
+    border:3px solid #38BDF8;box-shadow:0 0 18px rgba(56,189,248,.5);
+    background:radial-gradient(120px 120px at 50% 30%, #16305e 0%, #0b1220 70%);
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;}
+  #sw-cover .sw-cover-sum{font-size:38px;font-weight:900;color:#FFFFFF;letter-spacing:1px;text-shadow:0 0 14px rgba(125,211,252,.6);}
+  #sw-cover .sw-cover-swipe{width:130px;height:26px;display:block;}
+  #sw-cover .sw-cover-title{margin:0;font-size:34px;font-weight:900;letter-spacing:1px;color:#FFFFFF;
+    text-shadow:0 0 14px rgba(255,213,0,.35);}
+  #sw-cover .cover-candy{display:flex;justify-content:center;gap:10px;margin:12px 0 2px;}
+  #sw-cover .cover-candy span{width:14px;height:14px;border-radius:50%;}
+  #sw-cover .sw-cover-tag{color:#FFFFFF;font-size:16px;font-weight:700;margin:10px 0 0;}
+  #sw-cover .sw-cover-sub{color:#C9B8FF;font-size:14px;margin:6px 0 0;}
+  #sw-cover .sw-cover-best{color:#FFD500;font-size:15px;font-weight:800;margin:8px 0 0;min-height:20px;}
+  #sw-cover .cover-play{margin-top:16px;background:linear-gradient(90deg,#FF2E88,#FF8A00,#FFD500,#00E676,#00A8FF);
+    color:#fff;font-size:20px;font-weight:800;padding:14px 34px;border:0;border-radius:999px;cursor:pointer;
+    box-shadow:0 0 18px rgba(255,46,136,.55);text-shadow:0 1px 2px rgba(0,0,0,.45);}
+  #sw-cover .cover-note{font-size:13px;color:#A79ED1;margin:12px 0 0;}
+
+  /* ---- Swipe Math gameplay (ported from the v3 prototype; scoped to #scr-math) ---- */
+  #sw-gameWrap{width:100%;display:flex;flex-direction:column;align-items:center;}
+  #scr-math #sw-gameWrap{background:radial-gradient(1200px 800px at 50% -10%, #16305e 0%, #0b1220 55%) fixed, #0b1220;color:#eaf4ff;border-radius:16px;padding:10px 8px 14px;}
+  #scr-math .gtitle{color:#FFFFFF;}
+  #scr-math .sw-wrap{width:100%;max-width:520px;display:flex;flex-direction:column;gap:8px;}
+  #scr-math .sw-hud{display:flex;gap:8px;justify-content:space-between;}
+  #scr-math .sw-box{flex:1;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.10);border-radius:14px;padding:7px 4px;text-align:center;}
+  #scr-math .sw-num{font-size:18px;font-weight:800;color:#7dd3fc;}
+  #scr-math .sw-lbl{font-size:10px;letter-spacing:1.2px;text-transform:uppercase;color:#9db8d6;margin-top:2px;}
+  #scr-math .sw-level-dd{position:relative;display:flex;justify-content:center;}
+  #sw-levelToggle{background:rgba(255,255,255,.08);border:1px solid rgba(125,211,252,.45);color:#eaf4ff;border-radius:999px;padding:9px 16px;font-size:15px;font-weight:800;cursor:pointer;display:flex;align-items:center;gap:8px;}
+  #sw-levelToggle b{color:#7dd3fc;}
+  #sw-levelToggle .sw-caret{color:#9db8d6;font-size:13px;}
+  #sw-levelList{display:none;position:absolute;top:calc(100% + 6px);left:50%;transform:translateX(-50%);width:min(320px,100%);max-height:252px;overflow-y:auto;z-index:15;background:#0f1e38;border:1px solid rgba(125,211,252,.4);border-radius:14px;box-shadow:0 12px 30px rgba(0,0,0,.55);padding:6px;}
+  #sw-levelList.open{display:block;}
+  #scr-math .sw-level-opt{display:block;width:100%;text-align:left;background:none;border:none;color:#cfe6ff;font-size:15px;font-weight:700;padding:11px 12px;border-radius:10px;cursor:pointer;}
+  #scr-math .sw-level-opt.active{background:#38bdf8;color:#082f49;}
+  #scr-math .sw-level-opt.master{color:#fcd34d;}
+  #scr-math .sw-level-opt.master.active{background:#f59e0b;color:#451a03;}
+  #scr-math .sw-level-opt.locked{opacity:.55;}
+  #scr-math .sw-card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.10);border-radius:20px;padding:12px 12px;text-align:center;}
+  #scr-math .sw-level-name{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:#9db8d6;}
+  #scr-math .sw-problem{font-size:46px;font-weight:800;letter-spacing:1px;margin:4px 0 0;font-variant-numeric:tabular-nums;}
+  #scr-math .sw-timer-row{display:flex;justify-content:center;gap:8px;align-items:center;margin:2px 0 4px;}
+  #scr-math .sw-timer{font-size:17px;font-weight:800;color:#fcd34d;background:rgba(245,158,11,.12);border:1px solid rgba(245,158,11,.35);padding:3px 12px;border-radius:999px;font-variant-numeric:tabular-nums;}
+  #scr-math .sw-par{font-size:12px;color:#9db8d6;}
+  #scr-math .sw-answer-row{display:flex;justify-content:center;align-items:center;gap:8px;min-height:52px;}
+  #scr-math .sw-answer-box{min-width:130px;padding:4px 16px;border-radius:14px;background:#081120;border:2px dashed rgba(125,211,252,.35);font-size:34px;font-weight:800;color:#7dd3fc;letter-spacing:4px;font-variant-numeric:tabular-nums;}
+  #scr-math .sw-answer-box.correct{border-color:#22c55e;color:#4ade80;}
+  #scr-math .sw-answer-box.wrong{border-color:#ef4444;color:#f87171;animation:sw-shake .35s;}
+  @keyframes sw-shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+  #scr-math .sw-progress{display:flex;gap:6px;justify-content:center;margin-top:6px;}
+  #scr-math .sw-dot{width:12px;height:12px;border-radius:50%;background:rgba(255,255,255,.15);}
+  #scr-math .sw-dot.on{background:#22c55e;}
+  #scr-math .sw-draw-wrap{position:relative;}
+  #sw-pad{width:100%;height:260px;display:block;border-radius:20px;touch-action:none;overscroll-behavior:none;user-select:none;-webkit-user-select:none;background:linear-gradient(180deg, rgba(56,189,248,.07), rgba(56,189,248,.02));border:2px solid rgba(56,189,248,.45);cursor:crosshair;}
+  #scr-math .sw-draw-hint{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;color:#7d9bbd;font-size:16px;padding:0 30px;pointer-events:none;line-height:1.45;}
+  #scr-math .sw-controls{display:flex;gap:8px;}
+  #scr-math .sw-btn{flex:1;border:none;border-radius:14px;padding:12px 6px;font-size:16px;font-weight:800;cursor:pointer;background:rgba(255,255,255,.10);color:#eaf4ff;}
+  #scr-math .sw-btn:active{transform:scale(.97);}
+  #scr-math .sw-btn.small{flex:0 0 56px;}
+  #scr-math .sw-feedback{min-height:24px;text-align:center;font-size:16px;font-weight:700;}
+  #scr-math .sw-feedback.good{color:#4ade80;}
+  #scr-math .sw-feedback.bad{color:#f87171;}
+  #scr-math .sw-feedback.info{color:#7dd3fc;}
+  #sw-startBtn{display:none;margin-top:10px;width:100%;padding:14px 0;font-size:21px;font-weight:800;border:none;border-radius:16px;cursor:pointer;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.45);background:linear-gradient(90deg,#FF2E88,#FF8A00,#FFD500,#00E676,#00A8FF,#7C4DFF);}
+  #sw-startBtn.show{display:block;}
+  #sw-startBtn:active{transform:scale(.98);}
+  #sw-countdown{position:fixed;inset:0;z-index:30;display:none;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 45%, #1B1B5E 0%, #0A0A2E 60%, #05051F 100%);pointer-events:none;}
+  #sw-countdown.show{display:flex;}
+  #sw-countNum{width:280px;height:280px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:150px;font-weight:900;line-height:1;color:#FFFFFF;border:6px solid #FF2E88;text-shadow:0 0 18px rgba(255,255,255,.9), 0 0 42px rgba(255,46,136,.8);box-shadow:0 0 24px #FF2E88, 0 0 60px rgba(255,46,136,.65), inset 0 0 24px #00A8FF, inset 0 0 60px rgba(0,168,255,.5);transition:transform 120ms ease;}
+  #sw-countNum.go{border-color:#00E676;text-shadow:0 0 18px rgba(255,255,255,.9), 0 0 42px rgba(0,230,118,.8);box-shadow:0 0 24px #00E676, 0 0 60px rgba(0,230,118,.65), inset 0 0 24px #00E676, inset 0 0 60px rgba(0,230,118,.5);}
+  #scr-math .sw-draw-wrap.waiting{opacity:.45;}
+  #scr-math .sw-keypad{display:none;grid-template-columns:repeat(5,1fr);gap:8px;}
+  #scr-math .sw-keypad.open{display:grid;}
+  #scr-math .sw-key{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);color:#eaf4ff;font-size:22px;font-weight:800;border-radius:12px;padding:10px 0;cursor:pointer;text-align:center;}
+  #sw-overlay{position:fixed;inset:0;background:rgba(3,8,18,.86);display:none;align-items:center;justify-content:center;z-index:20;padding:20px;}
+  #sw-overlay.show{display:flex;}
+  #sw-overlay .sw-panel{background:#0f1e38;border:1px solid rgba(125,211,252,.4);border-radius:22px;padding:28px 22px;text-align:center;max-width:420px;width:100%;}
+  #sw-overlay h2{font-size:28px;margin-bottom:8px;color:#eaf4ff;}
+  #sw-overlay p{color:#b9d2ec;margin-bottom:18px;line-height:1.5;}
+  #sw-overlay .sw-btn{margin-top:8px;width:100%;}
+  #sw-overlay .sw-btn.primary{background:#38bdf8;color:#082f49;}
+
 
 /* ---- BLACK GAMEPLAY (prototype: restores the live dark look over v3's later light overrides) ---- */
 #scr-opus .score{color:var(--yl);}
@@ -2036,6 +2266,12 @@ body.nf-game-tight{background:#000000 !important;padding-top:10px;padding-bottom
         <span class="ds" style="display:block;">Dots appear one by one in the four corners and stay &mdash; count them all, and remember which corner held each color.</span>
         <span class="pr" id="pr-dotted" style="display:block;"></span></span>
       </button>
+      <button class="game-btn" id="go-math">
+        <img class="ms-menu-art" src="data:image/jpeg;base64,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j8Vb2z1H4x69e6fdwXdtLODHPBIJEcbF5DDg1x1eth7qlFeS/I/T8ki45dh4yVmoQ/8ASUTWf/IRt/8Arov86+5K+G7Rgt/AzEACRSSe3NfY/wDwm3gz/obtC/8AA+L/AOKr7/g2tCCrc8kvh3fqfn3iTh6tWWG9nFu3Nsm/5T5f+J//ACV7Xv8Ar5/9lFcmv3x9a6f4i3VrffFLWruyuYbm3kuNyTQuHRxgcgjg1zC/eH1r5HHyviqjX8z/ADP0TKU44GgnvyR/JH3TXyR8Wf8Aksmuf9dU/wDRa19Nf8Jt4M/6G7Qv/A+L/wCKr5f+J15aX/xY1m8sbqG6t5JEKTQOHRv3ajhhwea+54vr054SChJP3uj8mflfh1hq1LMKjqQaXI9019qJyVFFFfndz9kCiiii4DaKKKLgFFFFFwCiiii4BRRRRcAoooouAUUUUXAKKKKLgFFFFFwCiiii4BRRRRcAoooouAUUUUXAKKKKLgFFFFFwCiiii4BRRRRcAoooouAUUUUXAKKKKLgFFFFFwCiiii4BRRRRcAoooouAUUUUXAKKKKLgFFFFFwCiiii4BRRRRcAoooouAUUUUXAKKKKQBRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFNopAOoptFADqKbRQA6im0UAOoptFADqKbRQA6im0UAOoptFADqKbRQA6im0UAOoptFADqKbRQA6im0UAOoptFADqKbRQA6im0UAOoptFADqKbRQA6im0UAOoptFADqKbRQA6im0UAOoptFADqKbRQA6im0UAOoptFADqKbRQA6im0UAOoptFADqKbRQAUUUUgCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooA//Z" alt="Swipe Math art">
+        <span><span class="tt">Swipe Math</span>
+        <span class="ds" style="display:block;">Draw each answer with your finger — a rainbow laser reads your writing. 10 levels + Master, fractions and square roots at the top.</span>
+        <span class="pr" id="pr-math" style="display:block;"></span></span>
+      </button>
     </div>
     <div class="scores-row" id="ms-scores-row">
       <button type="button" id="ms-scores-cards">🏆 Cards</button>
@@ -2045,6 +2281,7 @@ body.nf-game-tight{background:#000000 !important;padding-top:10px;padding-bottom
       <button type="button" id="ms-scores-numeral">🏆 Numeral</button>
       <button type="button" id="ms-scores-sequence">🏆 Sequence</button>
       <button type="button" id="ms-scores-dotted">🏆 Dotted</button>
+      <button type="button" id="ms-scores-math">🏆 Math</button>
     </div>
 
   </section>
@@ -2657,6 +2894,65 @@ body.nf-game-tight{background:#000000 !important;padding-top:10px;padding-bottom
 </div>
   </section>
 
+  <!-- SWIPE MATH (8th game; merged 2026-12-09) -->
+  <section class="screen" id="scr-math">
+    <button class="back" data-back>← All games</button>
+    <div id="sw-cover">
+      <div class="sw-cover-arena" aria-hidden="true">
+        <div class="sw-cover-sum">8 + 8 =</div>
+        <svg class="sw-cover-swipe" viewBox="0 0 200 40" aria-hidden="true"><defs><linearGradient id="swGrad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF2E88"/><stop offset=".2" stop-color="#FF8A00"/><stop offset=".4" stop-color="#FFD500"/><stop offset=".6" stop-color="#00E676"/><stop offset=".8" stop-color="#00A8FF"/><stop offset="1" stop-color="#7C4DFF"/></linearGradient></defs><path d="M8 28 C 60 4, 140 34, 192 12" fill="none" stroke="url(#swGrad)" stroke-width="7" stroke-linecap="round"/></svg>
+      </div>
+      <h2 class="sw-cover-title">SWIPE <span style="color:#38bdf8">MATH</span></h2>
+      <div class="cover-candy" aria-hidden="true"><span style="background:#FF2E88"></span><span style="background:#FF8A00"></span><span style="background:#FFD500"></span><span style="background:#00E676"></span><span style="background:#00A8FF"></span></div>
+      <p class="sw-cover-tag">Draw the answer. Beat the clock.</p>
+      <p class="sw-cover-sub">10 levels + Master &bull; fractions &amp; square roots at the top<br>No typing &mdash; write every answer with your finger</p>
+      <p class="sw-cover-best" id="sw-coverBest"></p>
+      <button class="cover-play" id="sw-coverPlay" type="button">&#9654; Play</button>
+      <p class="cover-note">Tap Play to enter &mdash; then hit Start for 3-2-1-GO!</p>
+    </div>
+    <div id="sw-gameWrap" style="display:none">
+      <h2 class="gtitle">✏️ Swipe Math</h2>
+      <div class="sw-wrap">
+        <div class="sw-hud">
+          <div class="sw-box"><div class="sw-num" id="sw-hudLevel">1</div><div class="sw-lbl">Level</div></div>
+          <div class="sw-box"><div class="sw-num" id="sw-hudScore">0</div><div class="sw-lbl">Score</div></div>
+          <div class="sw-box"><div class="sw-num" id="sw-hudStreak">0</div><div class="sw-lbl">Streak 🔥</div></div>
+        </div>
+        <div class="sw-level-dd">
+          <button type="button" id="sw-levelToggle" aria-haspopup="true" aria-expanded="false"><b id="sw-levelCurrent">Level 1 · Warm-Up</b> <span class="sw-caret">▾</span></button>
+          <div class="sw-level-list" id="sw-levelList"></div>
+        </div>
+        <div class="sw-card">
+          <div class="sw-level-name" id="sw-levelName">Level 1 · Warm-Up</div>
+          <div class="sw-problem" id="sw-problem">1 + 5 =</div>
+          <div class="sw-timer-row"><div class="sw-timer" id="sw-timer">⏱ 0.0s</div><div class="sw-par" id="sw-parLabel"></div></div>
+          <div class="sw-answer-row"><div class="sw-answer-box" id="sw-answerBox">_</div></div>
+          <div class="sw-progress" id="sw-progress"></div>
+          <button id="sw-startBtn" type="button">▶&nbsp; START</button>
+        </div>
+        <div class="sw-draw-wrap waiting" id="sw-drawWrap">
+          <canvas id="sw-pad"></canvas>
+          <div class="sw-draw-hint" id="sw-drawHint">✍️ Write the WHOLE answer here at once — like on paper</div>
+        </div>
+        <div class="sw-controls" id="sw-controls">
+          <button class="sw-btn" id="sw-btnClear">Clear</button>
+          <button class="sw-btn small" id="sw-btnPad" title="Backup keypad">⌨️</button>
+        </div>
+        <div class="sw-keypad" id="sw-keypad"></div>
+        <div class="sw-feedback info" id="sw-feedback">Write the whole answer at once — messy is fine, fast is better. ⚡</div>
+      </div>
+    </div>
+    <div id="sw-countdown" aria-hidden="true"><div id="sw-countNum">3</div></div>
+    <div class="sw-overlay" id="sw-overlay">
+      <div class="sw-panel">
+        <h2 id="sw-ovTitle">Level cleared! 🎉</h2>
+        <p id="sw-ovText"></p>
+        <button class="sw-btn primary" id="sw-ovNext">Next level →</button>
+        <button class="sw-btn" id="sw-ovStay">Keep practicing this level</button>
+      </div>
+    </div>
+  </section>
+
 <script>
 (function(){
   "use strict";
@@ -2712,18 +3008,19 @@ body.nf-game-tight{background:#000000 !important;padding-top:10px;padding-bottom
     $("ms-board-ov").classList.add("show");
   }
   (function(){
-    [["ms-scores-cards","mindsprint-top10-cardmatch","Card Match \u2014 Top 10"],["ms-scores-numbers","mindsprint-top10-numberflash","Number Flash \u2014 Top 10"],["ms-scores-pictures","mindsprint-top10-pictureflash","Picture Flash \u2014 Top 10"],["ms-scores-opus","mindsprint-top10-opus","Opus Focus \u2014 Top 10"],["ms-scores-numeral","mindsprint-top10-numeral","Numeral Block \u2014 Top 10"],["ms-scores-sequence","mindsprint-top10-sequence","Find the Sequence \u2014 Top 10"],["ms-scores-dotted","mindsprint-top10-dotted","Dotted Mind \u2014 Top 10"]].forEach(function(t){ var b = document.getElementById(t[0]); if(b) b.addEventListener("click", function(){ msShowBoard(t[1], t[2]); }); });
+    [["ms-scores-cards","mindsprint-top10-cardmatch","Card Match \u2014 Top 10"],["ms-scores-numbers","mindsprint-top10-numberflash","Number Flash \u2014 Top 10"],["ms-scores-pictures","mindsprint-top10-pictureflash","Picture Flash \u2014 Top 10"],["ms-scores-opus","mindsprint-top10-opus","Opus Focus \u2014 Top 10"],["ms-scores-numeral","mindsprint-top10-numeral","Numeral Block \u2014 Top 10"],["ms-scores-sequence","mindsprint-top10-sequence","Find the Sequence \u2014 Top 10"],["ms-scores-dotted","mindsprint-top10-dotted","Dotted Mind \u2014 Top 10"],["ms-scores-math","mindsprint-top10-math","Swipe Math \u2014 Top 10"]].forEach(function(t){ var b = document.getElementById(t[0]); if(b) b.addEventListener("click", function(){ msShowBoard(t[1], t[2]); }); });
     $("ms-board-close").addEventListener("click", function(){ $("ms-board-ov").classList.remove("show"); });
     $("ms-board-ov").addEventListener("click", function(e){ if(e.target === $("ms-board-ov")) $("ms-board-ov").classList.remove("show"); });
   })();
 
 
   /* ---------- Navigation ---------- */
-  var screens = { home:$("scr-home"), cards:$("scr-cards"), numbers:$("scr-numbers"), pictures:$("scr-pictures"), opus:$("scr-opus"), numeral:$("scr-numeral"), sequence:$("scr-sequence"), dotted:$("scr-dotted") };
+  var screens = { home:$("scr-home"), cards:$("scr-cards"), numbers:$("scr-numbers"), pictures:$("scr-pictures"), opus:$("scr-opus"), numeral:$("scr-numeral"), sequence:$("scr-sequence"), dotted:$("scr-dotted"), math:$("scr-math") };
   function show(name){
-    if(name !== "cards"){ document.body.classList.remove("cm-full-game"); document.body.classList.remove("cm-cover-full"); } else if(!$("scr-cards").classList.contains("showing-game")){ document.body.classList.add("cm-cover-full"); } if(name !== "pictures"){ document.body.classList.remove("pf-cover-full"); } else if(!$("scr-pictures").classList.contains("showing-game")){ document.body.classList.add("pf-cover-full"); } if(name !== "numeral"){ document.body.classList.remove("nb-cover-full"); document.body.classList.remove("nb-full-game"); } else if(!$("scr-numeral").classList.contains("showing-game")){ document.body.classList.add("nb-cover-full"); } if(name !== "numbers"){ document.body.classList.remove("nf-cover-full"); document.body.classList.remove("nf-game-tight"); } else if(!$("scr-numbers").classList.contains("showing-game")){ document.body.classList.add("nf-cover-full"); document.body.classList.remove("nf-game-tight"); } else { document.body.classList.add("nf-game-tight"); }
+    if(name !== "cards"){ document.body.classList.remove("cm-full-game"); document.body.classList.remove("cm-cover-full"); } else if(!$("scr-cards").classList.contains("showing-game")){ document.body.classList.add("cm-cover-full"); } if(name !== "pictures"){ document.body.classList.remove("pf-cover-full"); document.body.classList.remove("pf-game-tight"); } else if(!$("scr-pictures").classList.contains("showing-game")){ document.body.classList.add("pf-cover-full"); document.body.classList.remove("pf-game-tight"); } else { document.body.classList.remove("pf-cover-full"); document.body.classList.add("pf-game-tight"); } if(name !== "numeral"){ document.body.classList.remove("nb-cover-full"); document.body.classList.remove("nb-full-game"); } else if(!$("scr-numeral").classList.contains("showing-game")){ document.body.classList.add("nb-cover-full"); } if(name !== "numbers"){ document.body.classList.remove("nf-cover-full"); document.body.classList.remove("nf-game-tight"); } else if(!$("scr-numbers").classList.contains("showing-game")){ document.body.classList.add("nf-cover-full"); document.body.classList.remove("nf-game-tight"); } else { document.body.classList.add("nf-game-tight"); } if(name !== "opus"){ document.body.classList.remove("op-game-tight"); document.body.classList.remove("op-cover-full"); } else if($("scr-opus").classList.contains("showing-game")){ document.body.classList.add("op-game-tight"); document.body.classList.remove("op-cover-full"); } else { document.body.classList.add("op-cover-full"); } if(name !== "sequence"){ document.body.classList.remove("seq-game-tight"); document.body.classList.remove("seq-cover-full"); } else if($("seq-game") && $("seq-game").style.display === "block"){ document.body.classList.add("seq-game-tight"); document.body.classList.remove("seq-cover-full"); } else { document.body.classList.remove("seq-game-tight"); document.body.classList.add("seq-cover-full"); } if(name !== "dotted"){ document.body.classList.remove("dt-cover-full"); } else if(document.getElementById("dt-gameWrap") && document.getElementById("dt-gameWrap").style.display === "flex"){ document.body.classList.remove("dt-cover-full"); } else { document.body.classList.add("dt-cover-full"); } if(name !== "math"){ document.body.classList.remove("sw-cover-full"); } else if(document.getElementById("sw-gameWrap") && document.getElementById("sw-gameWrap").style.display === "flex"){ document.body.classList.remove("sw-cover-full"); } else { document.body.classList.add("sw-cover-full"); }
     if(window.msCountdownCancel) window.msCountdownCancel();
     if(name !== "dotted" && typeof dtStop === "function") dtStop();
+    if(name !== "math" && typeof window.swStop === "function") window.swStop();
     for(var k in screens) screens[k].classList.toggle("on", k===name);
     window.scrollTo(0,0);
     if(name === "home" && typeof msOpusSave === "function") msOpusSave();
@@ -2738,6 +3035,7 @@ body.nf-game-tight{background:#000000 !important;padding-top:10px;padding-bottom
   $("go-numeral").addEventListener("click", function(){ show("numeral"); });
   $("go-sequence").addEventListener("click", function(){ show("sequence"); window.seqShowCover(); });
   $("go-dotted").addEventListener("click", function(){ show("dotted"); window.dtShowCover(); });
+  $("go-math").addEventListener("click", function(){ show("math"); window.swShowCover(); });
 
   function renderHomeProgress(){
     var n = store("mg_numbers_unlocked") || 1;
@@ -2750,6 +3048,8 @@ body.nf-game-tight{background:#000000 !important;padding-top:10px;padding-bottom
     $("pr-dotted").textContent = (dd && dd > 0) ? ("Progress: level "+(dd+1)+" of 10") : "";
     var ob = msLoadBoard("mindsprint-top10-opus");
     $("pr-opus").textContent = (ob && ob.length && ob[0].score > 0) ? ("Best: "+ob[0].score+" pts") : "";
+    var mb = msLoadBoard("mindsprint-top10-math");
+    $("pr-math").textContent = (mb && mb.length && mb[0].score > 0) ? ("Best: "+mb[0].score+" pts") : "";
   }
 
   /* ---------- 5-second flash timer with bar ---------- */
@@ -2870,6 +3170,7 @@ body.nf-game-tight{background:#000000 !important;padding-top:10px;padding-bottom
 
   /* ---------- Cover <-> game ---------- */
   function cmEnterGame(){
+    if(typeof FREE_MODE !== "undefined" && FREE_MODE && diff !== "easy"){ diff = "easy"; document.querySelectorAll("#scr-cards .controls button").forEach(function(b){ b.classList.toggle("active", b.getAttribute("data-diff") === "easy"); }); }
     $("cm-cover").style.display="none";
     $("cm-game").style.display="block";
     $("scr-cards").classList.add("showing-game"); document.body.classList.remove("cm-cover-full"); document.body.classList.add("cm-full-game");
@@ -3270,7 +3571,7 @@ body.nf-game-tight{background:#000000 !important;padding-top:10px;padding-bottom
   function pfEnterGame(){
     $("pf-cover").style.display="none";
     $("pf-game").style.display="block";
-    $("scr-pictures").classList.add("showing-game"); document.body.classList.remove("pf-cover-full");
+    $("scr-pictures").classList.add("showing-game"); document.body.classList.remove("pf-cover-full"); document.body.classList.add("pf-game-tight");
     window.scrollTo(0,0);
   }
   $("pf-playBtn").addEventListener("click", pfEnterGame);
@@ -3282,7 +3583,7 @@ body.nf-game-tight{background:#000000 !important;padding-top:10px;padding-bottom
     $("scr-pictures").classList.remove("pic-flashing");
     $("pf-game").style.display="none";
     $("pf-cover").style.display="block";
-    $("scr-pictures").classList.remove("showing-game"); document.body.classList.add("pf-cover-full");
+    $("scr-pictures").classList.remove("showing-game"); document.body.classList.add("pf-cover-full"); document.body.classList.remove("pf-game-tight");
     window.scrollTo(0,0);
   });
 
@@ -3612,6 +3913,8 @@ refreshGo(); /* Ninja is pre-selected, so Watch & Count is live on first open */
     if(!p || !s) return;
     p.addEventListener('click', function(){
       s.classList.add('showing-game');
+      document.body.classList.add('op-game-tight');
+      document.body.classList.remove('op-cover-full');
       if(window.wxShow) window.wxShow();
       window.scrollTo(0, 0);
     });
@@ -3677,7 +3980,11 @@ function renderLevels(){
   document.getElementById('nb-subtitle').textContent = 'Level ' + (current+1) + ' of 10';
 }
 
+/* 2026-12-08 unlock-box fix: collapse the Numeral play area so the unlock box lands in view when it appears; restored on any level (re)start. */
+function nbCollapseForUnlock(){ var g=document.getElementById('nb-grid'), p=document.getElementById('nb-pad'), l=document.getElementById('nb-levels'); if(g) g.style.display='none'; if(p) p.style.display='none'; if(l) l.style.display='none'; }
+function nbRestorePlay(){ var g=document.getElementById('nb-grid'), p=document.getElementById('nb-pad'), l=document.getElementById('nb-levels'); if(g) g.style.display=''; if(p) p.style.display=''; if(l) l.style.display=''; }
 function loadLevel(i){
+  nbRestorePlay();
   current = i; nbPending = i;
   state = lv().given.map(r => r.slice());
   selected = null;
@@ -3779,6 +4086,7 @@ document.getElementById('nb-resetBtn').addEventListener('click', ()=>{
   selected = null;
   document.getElementById('nb-feedback').textContent = '';
   document.getElementById('nb-nextBtn').style.display = 'none';
+  nbRestorePlay();
   render();
 });
 
@@ -3904,6 +4212,8 @@ document.getElementById('nb-nextBtn').addEventListener('click', ()=>{
     var c = document.getElementById("seq-cover"), g = document.getElementById("seq-game");
     if(c) c.style.display = "block";
     if(g) g.style.display = "none";
+    document.body.classList.remove("seq-game-tight");
+    document.body.classList.add("seq-cover-full");
     seqCoverBest();
     window.scrollTo(0,0);
   };
@@ -3913,6 +4223,8 @@ document.getElementById('nb-nextBtn').addEventListener('click', ()=>{
       var c = document.getElementById("seq-cover"), g = document.getElementById("seq-game");
       if(c) c.style.display = "none";
       if(g) g.style.display = "block";
+      document.body.classList.add("seq-game-tight");
+      document.body.classList.remove("seq-cover-full");
       window.scrollTo(0,0);
       seqEnsureStarted();
     });
@@ -4165,6 +4477,7 @@ loadLevel((function(){ var r = Number(store("mindsprint-resume-numeral")); retur
     dtFeedback.className = '';
     dtAnswerBox.classList.remove('dt-hidden');
     dtCheckBtn.classList.remove('dt-hidden');
+    dtPad.style.display = ''; dtAns.style.display = ''; /* unlock-box fix: re-show pad + input for the new round */
   }
   function dtCheckTotal() {
     if (dtPhase !== 'answering-total') return;
@@ -4233,6 +4546,10 @@ loadLevel((function(){ var r = Number(store("mindsprint-resume-numeral")); retur
         dtSetStatus('You did it! All 10 levels cleared!');
         dtNextAction = 'again';
         dtNextBtn.textContent = 'Play Again';
+      } else if (dtFree) {
+        dtNextAction = 'again';
+        dtNextBtn.textContent = 'Play Again';
+        dtShowUnlock('unlock-dotted');
       } else {
         dtNextAction = 'next';
         dtNextBtn.textContent = 'Next Level \u2192';
@@ -4245,6 +4562,8 @@ loadLevel((function(){ var r = Number(store("mindsprint-resume-numeral")); retur
     }
     dtSetStatus(passed ? 'Well counted!' : 'Watch the corners next time!');
     dtNextBtn.classList.remove('dt-hidden');
+    /* 2026-12-08 unlock-box fix: hide the total pad + input once the round is judged — pulls the unlock box into view. Re-shown in dtShowTotalQuestion. */
+    dtPad.style.display = 'none'; dtAns.style.display = 'none';
   }
   function dtAdvance() {
     dtNextBtn.classList.add('dt-hidden');
@@ -4264,6 +4583,7 @@ loadLevel((function(){ var r = Number(store("mindsprint-resume-numeral")); retur
     dtRenderLevels();
   }
   function dtStop() {
+    document.body.classList.remove('dt-game-tight');
     if (dtPhase === 'spawning' || dtPhase === 'holding') {
       dtClearTimers(); dtClearDots(); dtPhase = 'idle';
       dtHideAnswerUI(); dtStartBtn.classList.remove('dt-hidden');
@@ -4308,6 +4628,8 @@ loadLevel((function(){ var r = Number(store("mindsprint-resume-numeral")); retur
     var c = document.getElementById('dt-cover'), g = document.getElementById('dt-gameWrap');
     if(c) c.style.display = '';
     if(g) g.style.display = 'none';
+    document.body.classList.remove('dt-game-tight');
+    document.body.classList.add('dt-cover-full');
     dtCoverBest();
     window.scrollTo(0,0);
   };
@@ -4317,6 +4639,8 @@ loadLevel((function(){ var r = Number(store("mindsprint-resume-numeral")); retur
       /* 2026-11-08 (Bryan): Play only ENTERS the gameplay — no countdown, no round. Countdown runs on Start inside the gameplay. */
       document.getElementById('dt-cover').style.display = 'none';
       document.getElementById('dt-gameWrap').style.display = 'flex';
+      document.body.classList.add('dt-game-tight');
+      document.body.classList.remove('dt-cover-full');
     });
   })();
 
@@ -4329,6 +4653,1220 @@ loadLevel((function(){ var r = Number(store("mindsprint-resume-numeral")); retur
     var up = picUnlocked(); var rp = Number(store("mindsprint-resume-pictures"));
     if(Number.isInteger(rp) && rp >= 1 && rp <= up){ picSel = rp; renderPicLevels(); picStageLabel(); resetPicStage(); }
   }
+  /* ---- Swipe Math (8th game; merged 2026-12-09 from the v3 prototype) ---- */
+  /* Ported intact: laser swipe, recognizer, level ladder, scoring, par
+     times, Start gate + 3-2-1-GO countdown. Free gating + hub score save
+     added (see swFree / showLevelClear / dropdown build). */
+  (function(){
+
+  // ===== CORE-RECOGNIZER-START =====
+  // ===== NEW RECOGNIZER (replaces the old $P point-cloud engine) =====
+  // Why this replaced $P — measured, not guessed:
+  //  * $P flattens every stroke of a digit into ONE line, in drawn order, then
+  //    resamples it. Change the stroke order of a valid 5 (belly before bar)
+  //    and $P falls from 100% to 35% (misread as 8); a valid 7 cross-first
+  //    falls from 100% to 28% (misread as 9). The game's own segmenter sorts
+  //    strokes by horizontal centre before grouping, so even a correctly drawn
+  //    multi-stroke digit could be fed to $P in the wrong order whenever the
+  //    belly/crossbar centre happened to sit a hair left of the bar — the
+  //    intermittent "sometimes it works" failures Bryan saw.
+  //  * $P's greedy matcher weights the start of the stroke ~1 and the end
+  //    ~0, so the feature that tells 5 from 6, or 9 from 8 (the bottom loop /
+  //    tail), is discounted almost to zero.
+  //  * This engine rasterizes the SHAPE and compares it to prototype images.
+  //    Stroke order, stroke direction, loop start point and finger thickness
+  //    cannot change the raster, so they cannot change the answer. Size is
+  //    normalized by fitting the longest side into the grid, thickness is
+  //    normalized by drawing every stroke at one fixed width. No network,
+  //    no CDN, no model file: it runs offline on a static page, ~1ms/digit.
+  //  * TensorFlow.js + a MNIST CNN was considered and rejected for this
+  //    prototype: it needs a CDN load plus a model file, it fails offline,
+  //    and MNIST digits are pen-on-paper scans — a different domain from
+  //    finger-on-glass strokes — so its 99% MNIST score does not transfer
+  //    without a real dataset of this game's players' handwriting, which does
+  //    not exist yet. If that dataset is ever collected, a CNN is the right
+  //    next step; until then a shape matcher that can be tested headlessly
+  //    beats an untestable model download.
+  // Confidence: margin = (second-best distance - best distance) / second-best
+  // distance. A small margin means the shape is genuinely close to two digits.
+  // The game NEVER uses the expected answer to override a reading: every
+  // full-length reading auto-checks on the timer, confident or ambiguous
+  // (Bryan's direction 2026-10-24: no Check button — the game judges the
+  // best reading it got). A wrong reading is still marked wrong — that is
+  // the game working, not cheating.
+  const AMBIG_MARGIN = 0.25;
+
+  const BASE_DIGITS = {
+    "0": [
+      [[[50,3],[74,8],[90,24],[96,48],[92,72],[76,90],[52,97],[28,92],[11,74],[5,48],[9,25],[26,9],[50,3]]],
+      [[[58,4],[84,16],[94,44],[84,76],[56,96],[28,88],[10,58],[14,26],[34,8],[58,4]]],
+      [[[50,2],[70,10],[80,34],[78,66],[66,90],[46,98],[28,88],[18,60],[20,30],[32,10],[50,2]]],
+      [[[50,4],[66,10],[74,30],[74,70],[64,92],[48,96],[34,90],[26,70],[26,30],[36,10],[50,4]]],
+      [[[50,12],[74,14],[90,28],[92,52],[88,76],[70,90],[50,92],[28,90],[12,76],[8,50],[12,26],[30,14],[50,12]]]
+    ],
+    "1": [
+      [[[36,24],[54,7],[56,50],[56,97]]],
+      [[[52,6],[54,97]]],
+      [[[52,6],[54,97]],[[24,96],[82,96]]],
+      [[[40,20],[60,4],[50,50],[43,97]]],
+      [[[38,28],[54,8],[52,94]]],
+      // Swipe-style lambda 1s (added 2026-10-24, from Bryan's screenshot):
+      // his 1 is not a vertical line — it is a tall narrow lambda: a
+      // slanted leg up to a peak, then a near-vertical leg down. Without
+      // these, that shape sat ~40-48 away from every 1 prototype and read
+      // as 8 (40) instead — the "14 read as 89" bug. Same technique as
+      // the one-stroke 8s and flowing 5s.
+      [[[0,71],[8,45],[20,12],[27,0]],[[27,0],[29,23],[30,56],[31,100]]],
+      [[[0,80],[10,50],[22,14],[30,0]],[[30,0],[33,25],[34,60],[34,100]]],
+      [[[4,75],[12,45],[24,10],[30,0]],[[30,0],[31,30],[32,65],[32,100]]],
+      [[[0,71],[8,45],[20,12],[27,0],[29,23],[30,56],[31,100]]],
+      [[[0,65],[9,42],[20,12],[28,0]],[[28,0],[30,22],[31,50],[31,90]]],
+      // Bryan playtest styles (?v=10, 2026-10-25, traced from his ?v=9 screenshots):
+      // his hooked caret 1, small start curl, long right leg (play-5 style)
+      [[[34,30],[30,24],[36,18],[43,2],[67,98]]]
+    ],
+    "2": [
+      [[[15,26],[24,11],[45,4],[67,7],[81,19],[79,35],[64,53],[33,80],[16,93],[87,93]]],
+      [[[20,14],[44,6],[70,8],[80,20],[66,44],[24,84],[16,94],[86,94]]],
+      [[[16,28],[26,10],[50,4],[72,12],[74,30],[52,52],[26,76],[18,90],[44,95],[76,92],[90,86]]],
+      [[[28,26],[36,10],[56,6],[72,14],[68,30],[52,40],[36,52],[24,72],[22,90],[80,90]]],
+      // Bryan playtest styles (?v=10, 2026-10-25, traced from his ?v=9 screenshots):
+      // his flowing 2 with bottom loop and tail flick (play-2)
+      [[[17,28],[37,10],[62,2],[74,11],[67,28],[49,47],[33,63],[28,84],[40,98],[62,97],[70,79],[60,58],[49,49],[68,44],[83,37]]],
+      // his cursive 2 with bottom loop (play-6 style)
+      [[[16,41],[36,16],[50,2],[66,27],[59,52],[84,45],[59,75],[34,98],[50,73],[59,52]]],
+      // his looping 2 (play-7 style)
+      [[[18,40],[37,18],[62,2],[72,26],[72,51],[55,75],[38,98],[49,81],[82,59]]]
+    ],
+    "3": [
+      [[[19,15],[41,5],[65,7],[78,19],[70,36],[49,45],[69,51],[81,66],[72,86],[46,96],[23,88],[15,74]]],
+      [[[16,10],[84,10],[58,44],[76,54],[82,72],[66,92],[36,95],[16,84]]],
+      [[[22,12],[48,5],[72,10],[74,26],[52,44],[76,56],[78,76],[58,93],[30,92],[18,78]]],
+      [[[15,17],[43,4],[69,11],[71,31],[47,43],[71,53],[79,73],[61,94],[29,96],[13,81]]],
+      // Bryan playtest styles (?v=10, 2026-10-25, traced from his ?v=9 screenshots):
+      // his flowing open 3 (play-3 style)
+      [[[10,25],[28,17],[49,6],[70,2],[81,10],[77,25],[68,37],[80,41],[90,50],[83,69],[70,88],[54,98]]],
+      // his pointed 3, sharp middle beak, open bowl (play-4 style)
+      [[[17,21],[59,2],[25,54],[56,48],[83,47],[79,72],[59,93],[33,98]]]
+    ],
+    "4": [
+      [[[60,96],[60,8],[15,60],[90,60]]],
+      [[[18,12],[12,58],[88,58]],[[58,8],[58,96]]],
+      [[[66,98],[68,16],[64,6],[22,62],[94,62]]],
+      [[[70,98],[72,10],[26,64],[94,64]]],
+      [[[70,96],[70,8],[22,60],[92,60]]],
+      // Flowing swipe 4s (added 2026-10-24, from Bryan's screenshot):
+      // a curved diagonal (not straight), a slightly sagging bar, and a
+      // stem that rises well above the bar. Without these, that shape sat
+      // ~99 away from every 4 prototype and read as a confident 9 (42) —
+      // the "14 read as 89" bug. A 4 is not a 9: the 9's loop is closed,
+      // this 4's triangle is open at the top. Same technique as the
+      // one-stroke 8s and flowing 5s.
+      [[[53,0],[53,45],[53,100]],[[0,10],[1,29],[3,46],[14,45],[36,46],[53,45]]],
+      [[[53,0],[53,40],[53,100]],[[2,8],[4,25],[6,40],[20,40],[38,40],[53,40]]],
+      [[[52,0],[52,50],[52,100]],[[0,14],[1,32],[4,50],[16,50],[36,50],[52,50]]],
+      [[[60,0],[60,45],[60,100]],[[0,10],[2,28],[5,45],[18,45],[40,45],[60,45]]],
+      [[[53,100],[53,45],[3,46],[1,29],[0,10]]]
+    ],
+    "5": [
+      [[[79,7],[31,7],[27,38],[47,30],[69,37],[81,53],[75,77],[53,91],[28,87],[17,72]]],
+      [[[80,6],[28,6],[26,38]],[[47,30],[70,38],[81,56],[73,81],[50,93],[26,87],[17,72]]],
+      [[[82,6],[26,6],[24,44],[56,36],[80,50],[76,76],[52,92],[26,88],[16,70]]],
+      [[[80,14],[58,6],[34,12],[26,28],[36,44],[58,52],[74,62],[76,78],[60,92],[36,94],[20,84]]],
+      [[[70,8],[30,8],[28,40],[50,34],[72,44],[78,62],[66,86],[42,94],[22,86],[16,74]]],
+      [[[78,8],[58,4],[36,8],[28,24],[34,40],[52,46],[70,50],[80,64],[74,84],[56,94],[34,92],[20,80]]],
+      // Flowing one-stroke 5s (added 2026-10-24, from Bryan's screenshot):
+      // a diagonal top bar, one big open curve down the left side, a belly
+      // to the right, and a long tail back down-left — no flat top bar, no
+      // straight stem, no sharp corners. Before these, this style sat ~93
+      // away from every 5 prototype (normal digits score under ~15) and
+      // fell to 0 or 6 by handwriting. Same technique as the one-stroke 8s.
+      [[[68,40],[55,46],[42,44],[36,48],[32,58],[30,68],[36,78],[50,82],[64,80],[70,74],[62,82],[52,90],[42,95]]],
+      [[[68,40],[55,46],[42,44],[36,48],[32,58],[30,68],[36,78],[50,82],[64,80],[70,74],[58,86],[46,92]]],
+      [[[66,38],[54,44],[42,42],[36,48],[32,60],[32,70],[40,80],[54,84],[66,80],[70,72],[60,84],[48,92]]],
+      [[[70,42],[56,48],[44,46],[38,50],[34,60],[32,70],[40,80],[54,84],[68,82],[72,76],[64,86],[50,94]]],
+      [[[64,36],[52,42],[40,40],[36,46],[32,56],[30,66],[38,76],[52,80],[66,78],[70,72],[60,82],[48,90]]],
+      // Bryan playtest styles (?v=10, 2026-10-25, traced from his ?v=9 screenshots):
+      // his flat-top 5, curved belly, hook end (play-7 style)
+      [[[24,9],[76,2],[54,21],[38,42],[60,58],[72,73],[57,88],[38,98]]]
+    ],
+    "6": [
+      [[[72,11],[47,21],[29,45],[22,69],[29,87],[49,96],[69,89],[80,72],[73,54],[53,46],[35,55],[27,71]]],
+      [[[60,4],[46,24],[34,48],[28,70],[34,88],[52,96],[70,89],[79,73],[70,55],[50,50],[34,62],[29,76]]],
+      [[[58,8],[40,28],[30,54],[28,74],[40,90],[58,95],[74,86],[80,68],[72,52],[54,47],[38,56],[31,72]]],
+      [[[70,16],[44,30],[28,58],[30,80],[46,92],[66,88],[76,70],[64,54],[44,56],[32,70]]],
+      [[[74,6],[52,28],[36,56],[30,74],[40,89],[60,93],[73,80],[66,61],[47,57],[33,70]]],
+      [[[48,90],[29,82],[24,62],[35,48],[57,47],[71,60],[66,80],[50,90],[56,62],[68,34],[82,12]]],
+      [[[70,22],[50,34],[36,54],[32,74],[42,90],[60,92],[74,80],[72,62],[58,52],[42,58],[34,72]]],
+      // Wide-arch 6s (added 2026-12-08): a 6 drawn starting top-right with
+      // a broad flat arch over the top, then down and around the bottom loop
+      // with an inner curl. Without these, that style sat ~44 away from
+      // every 6 prototype (top arch reads as 0/8) and "360" failed ~7%.
+      [[[78,18],[60,6],[42,14],[32,36],[28,62],[36,86],[56,94],[72,82],[72,62],[56,50],[40,58],[32,72]]],
+      [[[74,24],[62,8],[44,12],[34,34],[30,60],[38,84],[58,92],[72,80],[68,60],[52,52],[38,60],[34,74]]],
+      [[[80,16],[62,4],[44,10],[32,30],[26,56],[32,82],[52,94],[70,86],[74,66],[60,52],[42,56],[30,70]]]
+    ],
+    "7": [
+      [[[13,9],[87,9],[50,97]]],
+      [[[13,9],[87,9],[50,97]],[[33,50],[73,50]]],
+      [[[22,22],[30,8],[88,8],[52,97]]],
+      [[[8,8],[92,8],[44,97]]],
+      [[[14,10],[86,10],[60,56],[44,94]]],
+      // Finger-smoothed 7s (?v=10, 2026-10-25): finger writing rounds
+      // the 7 corner, and smoothed 7s sat on the pointed-3 boundary
+      // (margins 0.06-0.12) and flipped to 3 under jitter. These are
+      // the library 7s Chaikin-smoothed (same smoothing the test uses).
+      [[[13,9],[18,9],[27,9],[41,9],[59,9],[71,14],[75,26],[73,42],[64,64],[57,80],[52,92],[50,97]]],
+      [[[13,9],[18,9],[27,9],[41,9],[59,9],[71,14],[75,26],[73,42],[64,64],[57,80],[52,92],[50,97]],[[33,50],[36,50],[40,50],[48,50],[58,50],[66,50],[70,50],[73,50]]],
+      [[[22,22],[22,21],[24,19],[25,17],[27,13],[32,11],[40,9],[52,8],[66,8],[75,14],[78,25],[74,41],[66,64],[59,80],[54,91],[52,97]]],
+      [[[8,8],[13,8],[24,8],[40,8],[60,8],[73,14],[78,25],[74,41],[62,64],[53,80],[47,91],[44,97]]],
+      [[[14,10],[18,10],[28,10],[41,10],[59,10],[71,13],[77,19],[76,27],[70,39],[64,50],[59,60],[54,70],[50,80],[47,87],[45,92],[44,94]]]
+    ],
+    "8": [
+      [[[50,45],[35,34],[30,18],[40,6],[59,4],[71,13],[69,29],[55,43],[48,52],[35,63],[31,79],[42,94],[61,95],[74,84],[72,64],[57,50],[50,45]]],
+      [[[50,6],[64,10],[68,22],[58,32],[44,30],[36,18],[44,7],[50,6],[62,38],[76,48],[78,66],[66,86],[48,94],[30,86],[22,66],[30,46],[50,38]]],
+      [[[50,5],[72,26],[50,48],[74,70],[52,95],[28,72],[48,48],[26,24],[50,5]]],
+      [[[50,8],[62,12],[60,26],[46,30],[36,20],[42,9],[50,8],[66,40],[78,58],[72,82],[54,95],[32,88],[24,64],[34,42],[50,32]]],
+      [[[50,5],[65,11],[67,24],[54,32],[38,27],[32,13],[41,5],[50,5]],[[52,37],[71,45],[75,64],[62,87],[41,89],[27,72],[33,49],[52,37]]],
+      [[[64,14],[46,4],[30,14],[44,40],[62,66],[70,86],[52,96],[32,86],[40,58],[56,34],[64,14]]],
+      [[[50,4],[64,10],[66,22],[56,32],[44,30],[36,18],[44,6],[50,4]],[[50,36],[72,44],[78,66],[66,90],[44,94],[26,80],[28,56],[50,36]]],
+      // One-continuous-stroke 8s (added 2026-10-24): top-first teardrop and
+      // open-loop constructions. Without these, a top-first 8 read correctly
+      // but with a median margin of only 0.31 (ambiguous 30% of the time, vs
+      // 0.81 for two-circle 8s), so it often showed the digit without
+      // auto-checking — which feels like "not recognized". With these, margin
+      // rises to ~0.91 and ambiguity falls to 0%, with no change to 6/9/3.
+      [[[50,4],[68,8],[74,22],[62,36],[50,42],[36,52],[28,68],[34,88],[52,96],[70,88],[76,68],[64,52],[50,42]]],
+      [[[50,8],[68,12],[72,26],[60,38],[50,44],[62,56],[74,70],[68,88],[50,94],[34,88],[28,68],[38,54],[50,44]]],
+      [[[50,6],[66,10],[72,24],[60,38],[48,44],[38,54],[30,70],[36,88],[54,96],[70,88],[76,68],[62,52],[50,44]]],
+      [[[48,10],[64,14],[70,28],[58,40],[46,44],[36,56],[30,72],[38,88],[56,95],[72,86],[76,66],[62,50],[48,44]]],
+      // Bryan playtest styles (?v=10, 2026-10-25, traced from his ?v=9 screenshots):
+      // his wide tilted 8 (play-0, one stroke)
+      [[[23,10],[40,3],[61,2],[77,7],[75,19],[59,33],[40,44],[29,57],[27,75],[33,92],[51,98],[69,88],[75,70],[65,56],[51,47]]],
+      // his narrow tilted 8, gap at top-left (play-5 style)
+      [[[58,4],[50,6],[44,14],[44,26],[50,36],[58,40],[66,48],[68,62],[62,76],[50,80],[42,70],[44,56],[50,46],[58,40]]]
+    ],
+    "9": [
+      [[[29,87],[53,77],[71,55],[79,33],[71,12],[51,4],[30,11],[21,27],[27,43],[45,51],[63,45],[77,31]]],
+      [[[78,30],[60,8],[38,8],[24,24],[26,44],[44,54],[66,48],[78,30],[70,70],[52,92]]],
+      [[[50,5],[68,10],[78,26],[72,42],[56,50],[38,44],[26,28],[32,12],[50,5],[74,34],[66,66],[54,95]]],
+      [[[76,24],[60,6],[38,8],[26,26],[34,46],[56,50],[74,40],[72,62],[58,88],[42,96]]],
+      [[[50,6],[70,12],[78,30],[66,48],[44,50],[28,38],[28,20],[44,8],[50,6],[66,40],[62,70],[52,94]]],
+      // Bryan playtest styles (?v=10, 2026-10-25, traced from his ?v=9 screenshots):
+      // his loop + long stem 9, two strokes (play-1)
+      [[[41,5],[60,2],[74,9],[71,26],[58,45],[38,54],[24,44],[22,22],[29,8],[41,5]],[[71,8],[76,28],[77,56],[78,84],[78,98]]],
+      // his loop + long stem 9, one stroke (play-1)
+      [[[41,5],[60,2],[74,9],[71,26],[58,45],[38,54],[24,44],[22,22],[29,8],[41,5],[71,8],[76,28],[77,56],[78,84],[78,98]]]
+    ]
+  };
+  // Backwards-compatible name for older test scripts.
+  const DIGIT_TEMPLATES = BASE_DIGITS;
+
+  const RASTER_GRID = 24, RASTER_FIT = 18, RASTER_HALF_W = 1.25, RASTER_FALLOFF = 1.3;
+
+  function smoothStrokes(strokes) {
+    return strokes.map(s => {
+      if (s.length < 3) return s.slice();
+      const out = [s[0]];
+      for (let i = 1; i < s.length - 1; i++)
+        out.push([(s[i-1][0] + 2*s[i][0] + s[i+1][0]) / 4, (s[i-1][1] + 2*s[i][1] + s[i+1][1]) / 4]);
+      out.push(s[s.length - 1]);
+      return out;
+    });
+  }
+
+  function strokeBBox(strokes) {
+    let mnx = Infinity, mxx = -Infinity, mny = Infinity, mxy = -Infinity;
+    for (const s of strokes) for (const p of s) {
+      mnx = Math.min(mnx, p[0]); mxx = Math.max(mxx, p[0]);
+      mny = Math.min(mny, p[1]); mxy = Math.max(mxy, p[1]);
+    }
+    return { mnx, mxx, mny, mxy, w: mxx - mnx, h: mxy - mny };
+  }
+
+  // Rasterize strokes to a RASTER_GRID x RASTER_GRID float image.
+  // Aspect is preserved (longest side fits RASTER_FIT); thickness is fixed,
+  // so finger size and stroke width cannot change the result.
+  // NOTE 2026-12-08: a second smoothing pass for small inputs was tried
+  // and REVERTED — it over-smooths corners and shortens strokes (tiny fell
+  // 99% -> 85%, 2->7 and 7->4 confusions appeared). One pass stays.
+  // Resample a stroke to uniform arclength spacing (2026-12-08): the
+  // [1,2,1] smoothing below is a per-POINT filter, so its corner-cutting
+  // depends on how far apart the points are. A sparse template (points
+  // 30-90 units apart) had its corners cut by tens of units, while dense
+  // finger input (points ~2-4 apart) kept its sharp corners — the SAME 4
+  // rasterized as two different shapes (sparse read as 4 at dist 5.3, dense
+  // read as 1 at dist 47). Resampling to a fixed 5-unit spacing first makes
+  // the raster invariant to input point density: templates, slow finger
+  // writing and fast finger writing all smooth over the same arclength.
+  function resampleStroke(s, step) { // step 10: see rasterize note;
+    if (s.length < 2) return s.slice();
+    const out = [s[0]];
+    let prev = s[0], acc = 0;
+    for (let i = 1; i < s.length; i++) {
+      let a = prev;
+      const b = s[i];
+      let seg = Math.hypot(b[0] - a[0], b[1] - a[1]);
+      while (acc + seg >= step) {
+        const t = (step - acc) / seg;
+        const p = [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t];
+        out.push(p);
+        a = p;
+        seg = Math.hypot(b[0] - a[0], b[1] - a[1]);
+        acc = 0;
+      }
+      acc += seg;
+      prev = b;
+    }
+    const last = s[s.length - 1];
+    const lo = out[out.length - 1];
+    if (Math.hypot(last[0] - lo[0], last[1] - lo[1]) > 0.01) out.push(last);
+    return out;
+  }
+  function rasterize(strokes) {
+    const resampled = strokes.map(s => resampleStroke(s, 5));
+    const sm = smoothStrokes(resampled);
+    const bb = strokeBBox(sm);
+    if (!isFinite(bb.w) || !isFinite(bb.h) || Math.max(bb.w, bb.h) < 6) return null;
+    const scale = RASTER_FIT / Math.max(bb.w, bb.h);
+    const ox = (RASTER_GRID - bb.w * scale) / 2 - bb.mnx * scale;
+    const oy = (RASTER_GRID - bb.h * scale) / 2 - bb.mny * scale;
+    const segs = [];
+    for (const s of sm) {
+      if (s.length === 1) segs.push([s[0][0]*scale + ox, s[0][1]*scale + oy, s[0][0]*scale + ox + 0.01, s[0][1]*scale + oy]);
+      for (let i = 0; i + 1 < s.length; i++)
+        segs.push([s[i][0]*scale + ox, s[i][1]*scale + oy, s[i+1][0]*scale + ox, s[i+1][1]*scale + oy]);
+    }
+    const img = new Float32Array(RASTER_GRID * RASTER_GRID);
+    for (let gy = 0; gy < RASTER_GRID; gy++) {
+      for (let gx = 0; gx < RASTER_GRID; gx++) {
+        const cx = gx + 0.5, cy = gy + 0.5;
+        let best = Infinity;
+        for (let k = 0; k < segs.length; k++) {
+          const x1 = segs[k][0], y1 = segs[k][1], x2 = segs[k][2], y2 = segs[k][3];
+          const dx = x2 - x1, dy = y2 - y1, len2 = dx*dx + dy*dy;
+          let t = len2 === 0 ? 0 : ((cx - x1)*dx + (cy - y1)*dy) / len2;
+          t = t < 0 ? 0 : (t > 1 ? 1 : t);
+          const d = Math.hypot(cx - (x1 + t*dx), cy - (y1 + t*dy));
+          if (d < best) best = d;
+        }
+        img[gy * RASTER_GRID + gx] = best <= RASTER_HALF_W ? 1 : Math.max(0, 1 - (best - RASTER_HALF_W) / RASTER_FALLOFF);
+      }
+    }
+    return img;
+  }
+
+  function transformStrokes(strokes, rotDeg, xScale) {
+    const r = rotDeg * Math.PI / 180, c = Math.cos(r), s = Math.sin(r);
+    return strokes.map(st => st.map(p => {
+      const px = (p[0] - 50) * xScale, py = p[1] - 50;
+      return [px * c - py * s + 50, px * s + py * c + 50];
+    }));
+  }
+
+  // Prototype library: every base style at 7 rotations x 4 widths.
+  // Rotations to ±30 and narrow/wide widths added 2026-12-08 (Bryan's brief):
+  // finger writing slants well past the old ±12° (a 30°-slanted 8 read at
+  // 35%, a 30°-slanted 4 at 43%) and narrow digits (0.6x wide: 5 read at
+  // 8%, 3 at 25%) sat far from every prototype. Measured with
+  // test-variants.js; load cost ~640ms for 2548 prototypes, ~5ms/digit.
+  // Two-tier scoring (2026-12-08): the expanded set fixes slant/narrow but
+  // its extra prototypes also steal borderline matches from ordinary digits
+  // (reverting everything restored test-new to 3244/3250, while the plain
+  // expansion sat at 3229 — the extra prototypes flipped ~10/450 mild
+  // multi-digit reads). So prototypes at the ORIGINAL v10 transforms
+  // (rot ±12°, widths 0.85/1.0/1.18) are "core" and score raw; the extra
+  // rotations/widths carry an EXTRA_PENALTY on their score, so they only
+  // win when the input genuinely matches them much better (a slanted or
+  // narrow digit) and never edge out a core prototype on a mild input.
+  // The reported distance is always the RAW distance (penalty-free), so the
+  // ≤36 validation thresholds in segmentation are unchanged.
+  const CORE_ROTS = [-12, 0, 12], CORE_XS = [0.85, 1.0, 1.18];
+  const EXTRA_PENALTY = 6;
+  const PROTOTYPES = [];
+  for (const d of Object.keys(BASE_DIGITS)) {
+    for (const style of BASE_DIGITS[d]) {
+      for (const rot of [-30, -20, -12, 0, 12, 20, 30]) {
+        for (const xs of [0.6, 0.7, 1.0, 1.3]) {
+          const img = rasterize(transformStrokes(style, rot, xs));
+          if (img) PROTOTYPES.push({ digit: d, img, rot, core: CORE_ROTS.includes(rot) && CORE_XS.includes(xs) });
+        }
+      }
+    }
+  }
+
+  function recognizeDigit(strokes) {
+    const img = rasterize(strokes);
+    if (!img) return null;
+    const perDigit = {};
+    for (let pi = 0; pi < PROTOTYPES.length; pi++) {
+      const p = PROTOTYPES[pi];
+      let ssd = 0;
+      for (let i = 0; i < img.length; i++) {
+        const diff = img[i] - p.img[i];
+        ssd += diff * diff;
+      }
+      const score = ssd + (p.core ? 0 : EXTRA_PENALTY);
+      const cur = perDigit[p.digit];
+      if (!cur || score < cur.score) perDigit[p.digit] = { score, raw: ssd, rot: p.rot, core: p.core };
+    }
+    const ranked = Object.keys(perDigit).map(d => ({ digit: d, dist: perDigit[d].raw, score: perDigit[d].score, rot: perDigit[d].rot, core: perDigit[d].core })).sort((a, b) => a.score - b.score);
+    const best = ranked[0], second = ranked[1];
+    // Margin is on the penalized score (what actually decided the ranking);
+    // the reported distances stay raw.
+    const margin = second ? (second.score - best.score) / second.score : 1;
+    // 1-vs-7 tiebreak (2026-12-08): a narrow 7 (0.6x wide) is genuinely
+    // close to a 1 in raster space — its steep diagonal reads as a stem
+    // (narrow 7 read at 68-80%). But a 7 always has a top bar and a 1 does
+    // not: count inked columns in the top band (grid rows 2-5). Measured:
+    // narrow 7 = 9-10 cols, narrow 1 = 3-4, flagged 1 = 4-6. Only applied
+    // when the contest is 1-vs-7 and the margin is small, so confident
+    // readings are never touched. Gated to mild rotations (2026-12-08):
+    // the top-band width is unreliable on a strongly slanted digit — a
+    // -30° 1's stem crosses the band diagonally and inks up to 11 columns,
+    // so the check forced slanted 1s to 7. Slanted inputs are already
+    // resolved correctly by their ±20/±30° prototypes, so the check only
+    // runs when the winning prototype is at a core rotation (|rot| ≤ 12°).
+    let digit = best.digit;
+    if (second && ((best.digit === "1" && second.digit === "7") || (best.digit === "7" && second.digit === "1")) && margin < 0.5 && Math.abs(best.rot) <= 12) {
+      let cols = 0;
+      for (let gx = 0; gx < RASTER_GRID; gx++) {
+        let m = 0;
+        for (let gy = 2; gy <= 5; gy++) m = Math.max(m, img[gy * RASTER_GRID + gx]);
+        if (m > 0.5) cols++;
+      }
+      if (cols >= 8) digit = "7";
+      else if (cols <= 6) digit = "1";
+    }
+    const chosen = ranked.find(r => r.digit === digit) || best;
+    return {
+      digit: digit, distance: chosen.dist,
+      secondDigit: second ? second.digit : null, secondDistance: second ? second.dist : null,
+      margin: margin, ambiguous: margin < AMBIG_MARGIN, candidates: ranked
+    };
+  }
+
+  // ---- Segmentation: whole handwritten number -> per-digit stroke groups ----
+  function strokeBox(s) {
+    let minX = Infinity, maxX = -Infinity, sumX = 0;
+    for (const p of s) { minX = Math.min(minX, p[0]); maxX = Math.max(maxX, p[0]); sumX += p[0]; }
+    return { minX, maxX, cx: sumX / s.length };
+  }
+  function groupBox(g) {
+    let minX = Infinity, maxX = -Infinity;
+    for (const s of g) { const b = strokeBox(s); minX = Math.min(minX, b.minX); maxX = Math.max(maxX, b.maxX); }
+    return { minX, maxX };
+  }
+  function densifyPoints(strokes, step) {
+    const out = [];
+    for (const s of strokes) {
+      for (let i = 0; i < s.length; i++) {
+        out.push(s[i]);
+        if (i + 1 < s.length) {
+          const a = s[i], b = s[i+1], d = Math.hypot(b[0]-a[0], b[1]-a[1]);
+          const n = Math.floor(d / step);
+          for (let k = 1; k < n; k++) out.push([a[0] + (b[0]-a[0])*(k/n), a[1] + (b[1]-a[1])*(k/n)]);
+        }
+      }
+    }
+    return out;
+  }
+  function splitStrokeAtX(stroke, splitX) {
+    const left = [], right = [];
+    for (let i = 0; i < stroke.length; i++) {
+      const p = stroke[i];
+      if (p[0] <= splitX) left.push(p); else right.push(p);
+      if (i + 1 < stroke.length) {
+        const q = stroke[i+1];
+        if ((p[0] <= splitX && q[0] > splitX) || (p[0] > splitX && q[0] <= splitX)) {
+          const t = (splitX - p[0]) / (q[0] - p[0] || 1e-9);
+          const cross = [splitX, p[1] + t * (q[1] - p[1])];
+          left.push(cross); right.push(cross);
+        }
+      }
+    }
+    return [left, right];
+  }
+  // Split one group into two at a vertical valley in its ink projection.
+  // Returns [leftGroup, rightGroup] or null when no valley exists.
+  function splitGroupByValley(g) {
+    const pts = densifyPoints(g, 2);
+    const bb = strokeBBox(g);
+    const width = bb.w;
+    if (width < 16) return null;
+    const BIN = 2, nb = Math.max(1, Math.floor(width / BIN));
+    const counts = new Array(nb).fill(0);
+    for (const p of pts) {
+      const bi = Math.min(nb - 1, Math.max(0, Math.floor((p[0] - bb.mnx) / BIN)));
+      counts[bi]++;
+    }
+    const smooth = counts.map((c, i) => ((counts[i-1] || 0) + 2*c + (counts[i+1] || 0)) / 4);
+    const maxC = Math.max.apply(null, smooth);
+    // Search only the middle 30–70% of the group: a two-digit group splits
+    // near its middle, while a valley inside one digit (e.g. the waist of
+    // an 8) sits outside that band or is much weaker.
+    const lo = Math.floor(nb * 0.30), hi = Math.ceil(nb * 0.70);
+    let bestVal = Infinity;
+    for (let i = lo; i <= hi; i++) {
+      const leftW = (i + 1) * BIN, rightW = width - leftW;
+      if (leftW < 8 || rightW < 8) continue;
+      if (smooth[i] < bestVal) bestVal = smooth[i];
+    }
+    if (!isFinite(bestVal) || bestVal > 0.5 * maxC) return null;
+    // Centre of the valley, not its first minimum bin (2026-12-08): the old
+    // code took the FIRST minimum bin, which sits at the valley's edge —
+    // right against one digit's stem — so the 12-unit trim then ate that
+    // whole stem and the split was rejected (a Π "11" failed 60% of the
+    // time under jitter). Take the middle of the longest run of
+    // near-minimum bins instead.
+    let runStart = -1, runLen = 0, bestRunStart = -1, bestRunLen = 0;
+    for (let i = lo; i <= hi + 1; i++) {
+      const leftW = (i + 1) * BIN, rightW = width - leftW;
+      const ok = i <= hi && leftW >= 8 && rightW >= 8 && smooth[i] <= bestVal + 0.5;
+      if (ok) { if (runStart < 0) runStart = i; runLen++; }
+      else { if (runLen > bestRunLen) { bestRunLen = runLen; bestRunStart = runStart; } runStart = -1; runLen = 0; }
+    }
+    if (bestRunLen <= 0) return null;
+    const bestBin = bestRunStart + Math.floor(bestRunLen / 2);
+    const splitX = bb.mnx + (bestBin + 1) * BIN;
+    const left = [], right = [];
+    for (const s of g) {
+      const b = strokeBox(s);
+      if (b.maxX <= splitX) left.push(s);
+      else if (b.minX > splitX) right.push(s);
+      else {
+        const parts = splitStrokeAtX(s, splitX);
+        if (parts[0].length >= 2) left.push(parts[0]);
+        if (parts[1].length >= 2) right.push(parts[1]);
+      }
+    }
+    if (left.length === 0 || right.length === 0) return null;
+    // Connected case (one stroke holding two digits): the stroke crossing
+    // the valley is the travel between digits, belonging to neither digit.
+    // Trim a band around the valley out of that one stroke, so neither digit
+    // inherits the connector as a diagonal tail/head.
+    if (g.length === 1) {
+      const TRIM = 8;
+      const l = left[0].filter(p => p[0] <= splitX - TRIM);
+      const r = right[0].filter(p => p[0] >= splitX + TRIM);
+      if (l.length < 2 || r.length < 2) return null;
+      return [[l], [r]];
+    }
+    return [left, right];
+  }
+
+  // Split one single-stroke group holding TWO digits written without
+  // lifting the finger (a "11" as a Π or U shape: two stems joined by one
+  // bar). A plain valley cut would also slice a 0 or an 8, so two guards:
+  // (a) the valley column must be empty through the middle 30-70% of the
+  // height — an 8's waist crosses there, a connected pair's bar does not
+  // (it sits at the top or the bottom); (b) both halves must read as clean
+  // digits (distance ≤ 36, same threshold as the side-pair test) or the
+  // split is rejected and the group stays one digit. A diagonal zigzag
+  // "11" (down-up-down-up-down) fails guard (a) — its connector slashes
+  // through the middle — and stays one digit; nobody writes 11 that way.
+  // (2026-12-08)
+  function splitConnectedPair(g) {
+    if (g.length !== 1) return null;
+    const split = splitGroupByValley(g);
+    if (!split) return null;
+    let leftMax = -Infinity, rightMin = Infinity;
+    for (const s of split[0]) for (const p of s) leftMax = Math.max(leftMax, p[0]);
+    for (const s of split[1]) for (const p of s) rightMin = Math.min(rightMin, p[0]);
+    const valleyX = (leftMax + rightMin) / 2;
+    const bb = strokeBBox(g);
+    const yLo = bb.mny + 0.30 * bb.h, yHi = bb.mny + 0.70 * bb.h;
+    const pts = densifyPoints(g, 2);
+    for (const p of pts) {
+      if (Math.abs(p[0] - valleyX) <= 3 && p[1] >= yLo && p[1] <= yHi) return null;
+    }
+    const ld = recognizeDigit(split[0]), rd = recognizeDigit(split[1]);
+    if (!ld || !rd || ld.distance > 36 || rd.distance > 36) return null;
+    return split;
+  }
+
+  function segmentStrokes(strokes, expectedCount) {
+    if (strokes.length === 0) return [];
+    const sorted = strokes.slice().sort((a, b) => strokeBox(a).cx - strokeBox(b).cx);
+    const GAP = 7;
+    let groups = [[sorted[0]]];
+    for (let i = 1; i < sorted.length; i++) {
+      const cur = groups[groups.length - 1];
+      const cb = groupBox(cur), nb = strokeBox(sorted[i]);
+      if (nb.minX <= cb.maxX + GAP) cur.push(sorted[i]);
+      else groups.push([sorted[i]]);
+    }
+    while (groups.length > expectedCount) {
+      let bestI = 0, bestGap = Infinity;
+      for (let i = 0; i < groups.length - 1; i++) {
+        const gap = groupBox(groups[i + 1]).minX - groupBox(groups[i]).maxX;
+        if (gap < bestGap) { bestGap = gap; bestI = i; }
+      }
+      groups.splice(bestI, 2, groups[bestI].concat(groups[bestI + 1]));
+    }
+    while (groups.length < expectedCount) {
+      let widestI = -1, widestW = -1;
+      groups.forEach((g, i) => { const b = groupBox(g); if (b.maxX - b.minX > widestW) { widestW = b.maxX - b.minX; widestI = i; } });
+      const g = groups[widestI];
+      // FIX 2026-10-24 (the 29->99 cause): the old code tried a vertical
+      // valley cut FIRST, even when the group held two whole digits. That
+      // cut sliced BOTH digits' strokes at one x, so each side inherited a
+      // fragment of the other digit — e.g. close "89" became "69", "18"
+      // became "68"/"88", and by the same mechanism "29" became "99".
+      // Correct order: assign WHOLE strokes to digits first; only cut a
+      // stroke when it is the only stroke in the group AND it is clearly
+      // wider than any single digit (w/h > 1.30 — single digits max out
+      // near 0.97). A single digit must never be force-split: a partial
+      // number then returns short text ("keep writing") instead of
+      // auto-checking as a confident wrong full number (old code turned a
+      // lone 9 into "11"/"01" with high confidence). The old mid-X cut
+      // fallback for single strokes is deleted for the same reason.
+      if (g.length >= 2) {
+        // FIX 2026-10-24 (two-circle 8 -> "00"): a multi-stroke group is
+        // only split when its strokes are genuinely side by side — their
+        // centres well apart. Strokes of ONE digit (the two stacked loops
+        // of an 8, the strokes of a 4 or 5) have nearly the same centre,
+        // so splitting them turns one digit into two wrong digits. When
+        // the centres are close, do NOT split: the group stays one digit
+        // and the number returns short ("keep writing") instead of a
+        // confident wrong full number. Threshold 18 in normalized units:
+        // side-by-side digits are ~40+ apart at phone scale, stacked
+        // loops ~0-5 apart. Cutting at the largest centre gap (not the
+        // box gap) also handles digits that overlap slightly in x.
+        const ss = g.slice().sort((a, b) => strokeBox(a).cx - strokeBox(b).cx);
+        let cut = 1, bestGap = -Infinity;
+        for (let i = 0; i < ss.length - 1; i++) {
+          const gap = strokeBox(ss[i + 1]).cx - strokeBox(ss[i]).cx;
+          if (gap > bestGap) { bestGap = gap; cut = i + 1; }
+        }
+        // Split only when the cut is real: either the right strokes start
+        // to the right of everything on the left (box gap > 0, e.g. a
+        // narrow "1" next to an 8, centres only ~17 apart), or the centres
+        // are well apart (digits overlapping slightly in x). Stacked
+        // loops of one 8 fail both tests (box gap deeply negative, centres
+        // ~1 apart) and stay together as one digit.
+        let leftMax = -Infinity;
+        for (let j = 0; j < cut; j++) leftMax = Math.max(leftMax, strokeBox(ss[j]).maxX);
+        const boxGap = strokeBox(ss[cut]).minX - leftMax;
+        // FIX 2026-10-24 (13 read as 9/6/8): a narrow "1" written overlapping
+        // a "3" also fails both tests above (centres only ~11 apart at phone
+        // scale, box gap negative), so the pair stayed one group and the
+        // merged shape read as a single digit (9/6/8 by handwriting). But an
+        // overlapping pair is NOT stacked strokes: its sides sit in the same
+        // vertical band (unlike an 8's loops, one above the other) and each
+        // side reads as a clean digit on its own. A lone multi-stroke digit
+        // fails this test: its sides are either stacked (8, 5) or one side
+        // is a fragment (a 4's diagonal+bar scores ~129). Threshold 36:
+        // jittered true digits top out at ~31, fragments bottom out at ~42.
+        // Scale-free: all comparisons are ratios of the group height. This
+        // is only an extra way to split: a miss behaves exactly like today.
+        let sidePair = false;
+        {
+          const centre = strokes => { let sx = 0, sy = 0, n = 0; for (const s of strokes) for (const p of s) { sx += p[0]; sy += p[1]; n++; } return { x: sx / n, y: sy / n }; };
+          const lc = centre(ss.slice(0, cut)), rc = centre(ss.slice(cut));
+          const gh = Math.max(1, strokeBBox(g).h);
+          if (Math.abs(lc.y - rc.y) <= 0.30 * gh && Math.abs(lc.x - rc.x) >= 0.12 * gh) {
+            const ld = recognizeDigit(ss.slice(0, cut)), rd = recognizeDigit(ss.slice(cut));
+            sidePair = !!(ld && rd && ld.distance <= 36 && rd.distance <= 36);
+          }
+        }
+        if (!(boxGap > 0 || bestGap >= 18 || sidePair)) break; // stacked strokes of one digit: do not split
+        groups.splice(widestI, 1, ss.slice(0, cut), ss.slice(cut));
+        continue;
+      }
+      const bb = strokeBBox(g);
+      // Connected pair first: one stroke holding two digits (Π/U "11").
+      // Only then the width gate — a pair of narrow stems is narrower than
+      // any single digit, so the old w/h test would have stopped here.
+      const pair = splitConnectedPair(g);
+      if (pair) { groups.splice(widestI, 1, pair[0], pair[1]); continue; }
+      if (bb.w / Math.max(1, bb.h) < 1.30) break; // single digit: return partial, do not force-split
+      const split = splitGroupByValley(g);
+      if (split) { groups.splice(widestI, 1, split[0], split[1]); continue; }
+      break;
+    }
+    return groups;
+  }
+
+  function recognizeNumber(strokes, expectedCount) {
+    const groups = segmentStrokes(strokes, expectedCount);
+    let text = "";
+    const details = [];
+    for (const g of groups) {
+      const r = recognizeDigit(g);
+      if (r) { text += r.digit; details.push(r); }
+    }
+    return { text, details, groupCount: groups.length, ambiguous: details.some(d => d.ambiguous) };
+  }
+
+  // ===== CORE-RECOGNIZER-END =====
+
+  // ---------------- Game ----------------
+  const $ = id => document.getElementById(id);
+  var swFree = (typeof FREE_MODE !== "undefined" && FREE_MODE);
+  const rnd = (min, max) => Math.floor(Math.random() * (max - min + 1)) + min;
+  const pick = arr => arr[Math.floor(Math.random() * arr.length)];
+
+  function add(min, max) { const a = rnd(min, max), b = rnd(min, max); return { q: a + " + " + b, a: a + b }; }
+  function sub(min, max) { let a = rnd(min, max), b = rnd(min, max); if (b > a) [a, b] = [b, a]; return { q: a + " − " + b, a: a - b }; }
+  function mul(aMin, aMax, bMin, bMax) { const a = rnd(aMin, aMax), b = rnd(bMin, bMax); return { q: a + " × " + b, a: a * b }; }
+  function div(dMin, dMax, qMin, qMax) { const d = rnd(dMin, dMax), q = rnd(qMin, qMax); return { q: (d * q) + " ÷ " + d, a: q }; }
+  function sqrtP(rMin, rMax) { const r = rnd(rMin, rMax); return { q: "√" + (r * r), a: r }; }
+  function sqr(aMin, aMax) { const a = rnd(aMin, aMax); return { q: a + "²", a: a * a }; }
+  // Fraction with a whole-number answer: "1/2 of 14" → 7. Denominator from
+  // {2,3,4,5,10}, numerator below it, base a multiple of the denominator so
+  // the answer is always a plain number the player can write. (2026-12-08)
+  function frac() {
+    const den = pick([2, 3, 4, 5, 10]);
+    const num = rnd(1, den - 1);
+    const k = rnd(2, 12);
+    return { q: num + "/" + den + " of " + (den * k), a: num * k };
+  }
+
+  const LEVELS = [
+    { name: "Warm-Up",       gens: [() => add(1, 9), () => sub(1, 9)] },
+    { name: "Getting Going", gens: [() => add(5, 20), () => sub(5, 20)] },
+    { name: "Hundreds",      gens: [() => add(15, 99), () => sub(15, 99)] },
+    { name: "Times Tables",  gens: [() => mul(2, 9, 2, 9), () => div(2, 9, 2, 9)] },
+    { name: "Double Digits", gens: [() => mul(12, 99, 2, 9), () => div(3, 9, 11, 30)] },
+    { name: "Thousands",     gens: [() => add(120, 999), () => sub(120, 999)] },
+    { name: "Big Multiply",  gens: [() => mul(12, 49, 12, 49), () => div(4, 9, 21, 99)] },
+    { name: "Mixed Bag",     gens: [() => mul(101, 499, 3, 9), () => div(6, 12, 21, 60), () => add(500, 4999), () => sub(500, 4999)] },
+    { name: "Heavy Numbers", gens: [() => mul(21, 99, 21, 99), () => div(12, 25, 21, 75), () => add(1000, 9999), () => sub(1000, 9999)] },
+    // Level 10 (2026-12-08): fractions and square roots join the mix —
+    // listed three times each (30% each) so ~5 in 6 level clears meet both.
+    { name: "Expert",        gens: [() => mul(101, 299, 21, 49), () => div(15, 35, 31, 85), () => add(5000, 49999), () => sub(5000, 49999), () => frac(), () => frac(), () => frac(), () => sqrtP(6, 25), () => sqrtP(6, 25), () => sqrtP(6, 25)] },
+    { name: "MASTER · Square Roots", master: true,
+      gens: [() => sqrtP(6, 60), () => sqrtP(6, 60), () => sqr(11, 25), () => mul(21, 99, 21, 99), () => div(12, 35, 21, 85)] }
+  ];
+  const GOAL = 5;
+
+  let level = 0, score = 0, streak = 0, cleared = 0, attempts = 0, started = false;
+  let problem = null, entered = "";
+  let problemStart = 0, timerInt = null, levelTimes = [];
+
+  function parTime() {
+    const digits = String(problem.a).length;
+    return 3 + 1.3 * digits + 0.9 * level;
+  }
+
+  // Level dropdown (2026-12-08, Bryan): one compact control instead of the
+  // 1-10 + Master chip row. All levels always selectable — no locking, same
+  // as the chips were; the toggle label always shows the current level.
+  const ddList = $("sw-levelList");
+  LEVELS.forEach((lv, i) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    const swLocked = swFree && i !== 0; // free mode: only Level 1 is open
+    b.className = "sw-level-opt" + (lv.master ? " master" : "") + (swLocked ? " locked" : "");
+    b.textContent = (lv.master ? "★ Master · Square Roots" : ("Level " + (i + 1) + " · " + lv.name)) + (swLocked ? " 🔒" : "");
+    b.onclick = () => {
+      closeDropdown();
+      if (swFree && i !== 0) {
+        // Locked level: show the unlock box in view without loading the level
+        // (Numeral Block Enter-on-locked-level pattern). The player stays on
+        // Level 1 and can get back by picking it in the dropdown.
+        if (typeof showUnlock === "function") showUnlock("unlock-math"); // paid file has no showUnlock — guard like Dotted
+        swCollapseForUnlock();
+        return;
+      }
+      if (typeof hideUnlock === "function") hideUnlock("unlock-math"); // paid file has no hideUnlock — guard like Dotted
+      swRestorePlay();
+      setLevel(i);
+    };
+    ddList.appendChild(b);
+  });
+  function closeDropdown() { ddList.classList.remove("open"); $("sw-levelToggle").setAttribute("aria-expanded", "false"); }
+  $("sw-levelToggle").onclick = (e) => {
+    e.stopPropagation();
+    const open = ddList.classList.toggle("open");
+    $("sw-levelToggle").setAttribute("aria-expanded", String(open));
+  };
+  document.addEventListener("click", (e) => {
+    if (!$("sw-levelToggle").contains(e.target) && !ddList.contains(e.target)) closeDropdown();
+  });
+  // Keypad fallback (manual entry)
+  const padEl = $("sw-keypad");
+  "1234567890".split("").forEach(d => {
+    const k = document.createElement("button");
+    k.className = "sw-key"; k.textContent = d;
+    k.onclick = () => { if (!started) return; clearInk(); inkConsumed = false; entered = (entered + d).slice(0, 6); renderAnswer(); tick(); if (entered.length === String(problem.a).length) setTimeout(checkAnswer, 250); };
+    padEl.appendChild(k);
+  });
+  $("sw-btnPad").onclick = () => padEl.classList.toggle("open");
+
+  function setLevel(i) {
+    level = i; cleared = 0; levelTimes = [];
+    [...ddList.children].forEach((c, j) => c.classList.toggle("active", j === i));
+    $("sw-levelCurrent").textContent = LEVELS[i].master ? "★ Master" : ("Level " + (i + 1) + " · " + LEVELS[i].name);
+    $("sw-hudLevel").textContent = LEVELS[i].master ? "★" : (i + 1);
+    $("sw-levelName").textContent = (LEVELS[i].master ? "Master Level" : "Level " + (i + 1)) + " · " + LEVELS[i].name;
+    newProblem(false);
+    setFeedback("Level " + (LEVELS[i].master ? "Master" : (i + 1)) + " — " + LEVELS[i].name + ". Write the whole answer at once!", "info");
+  }
+
+  function startTimer() {
+    problemStart = performance.now();
+    clearInterval(timerInt);
+    const show = () => { $("sw-timer").textContent = "⏱ " + ((performance.now() - problemStart) / 1000).toFixed(1) + "s"; };
+    show();
+    timerInt = setInterval(show, 100);
+  }
+  function stopTimer() {
+    clearInterval(timerInt);
+    return (performance.now() - problemStart) / 1000;
+  }
+  // Start gate (2026-12-08, Bryan): the round and the clock do not run until
+  // START is tapped. Level entry (Play, level change, level-clear Next,
+  // "keep practicing") shows the problem with the timer at 0.0s and the Start
+  // button; problems inside a level flow on answers exactly as before.
+  function beginRound() {
+    swRestorePlay();
+    fitCanvas();
+    started = true;
+    $("sw-startBtn").classList.remove("show");
+    $("sw-drawWrap").classList.remove("waiting");
+    startTimer();
+  }
+  function waitForStart() {
+    started = false;
+    cancelCountdown();
+    clearInterval(timerInt);
+    $("sw-timer").textContent = "⏱ 0.0s";
+    $("sw-startBtn").classList.add("show");
+    $("sw-drawWrap").classList.add("waiting");
+  }
+
+  // 3-2-1-GO countdown (2026-12-08, Bryan): the standard MindSprint flow —
+  // Start → countdown → round begins. Same 700ms steps and look as the hub's
+  // msCountdown. `started` stays false through the whole countdown, so the
+  // existing pad/keypad gating covers it: the timer sits at 0.0 and no input
+  // is accepted until GO fires beginRound(). A level change mid-countdown
+  // (dropdown) cancels it via waitForStart, so a stale countdown can never
+  // start a round the player didn't tap Start for.
+  let countingDown = false, cdTimers = [];
+  function cancelCountdown() {
+    countingDown = false;
+    cdTimers.forEach(clearTimeout); cdTimers = [];
+    $("sw-countdown").classList.remove("show");
+  }
+  function runCountdown(done) {
+    cancelCountdown();
+    countingDown = true;
+    const o = $("sw-countdown"), n = $("sw-countNum");
+    const steps = ["3", "2", "1", "GO"];
+    o.classList.add("show");
+    (function showStep(i) {
+      if (!countingDown) return;
+      if (i >= steps.length) { o.classList.remove("show"); countingDown = false; done(); return; }
+      n.textContent = steps[i];
+      n.classList.toggle("go", steps[i] === "GO");
+      n.style.transform = "scale(1.35)";
+      beep(steps[i] === "GO" ? 880 : 520, steps[i] === "GO" ? 0.25 : 0.09, 0, "triangle");
+      cdTimers.push(setTimeout(() => { n.style.transform = "scale(1)"; }, 90));
+      cdTimers.push(setTimeout(() => showStep(i + 1), 700));
+    })(0);
+  }
+
+  function newProblem(startNow) {
+    problem = pick(LEVELS[level].gens)();
+    entered = ""; attempts = 0;
+    clearInk();
+    $("sw-problem").textContent = problem.q + " =";
+    $("sw-parLabel").textContent = "par " + parTime().toFixed(0) + "s — beat it for bonus ⚡";
+    renderAnswer(); renderProgress();
+    if (startNow) beginRound(); else waitForStart();
+  }
+
+  function renderAnswer() {
+    const box = $("sw-answerBox");
+    box.textContent = entered === "" ? "_" : entered;
+    box.classList.remove("correct", "wrong");
+  }
+  function renderProgress() {
+    const p = $("sw-progress"); p.innerHTML = "";
+    for (let i = 0; i < GOAL; i++) {
+      const d = document.createElement("div");
+      d.className = "sw-dot" + (i < cleared ? " on" : "");
+      p.appendChild(d);
+    }
+  }
+  function setFeedback(msg, kind) {
+    const f = $("sw-feedback");
+    f.textContent = msg;
+    f.className = "sw-feedback " + (kind || "");
+  }
+
+  function checkAnswer() {
+    if (entered === "" || !problem) return;
+    inkConsumed = true;
+    const val = parseInt(entered, 10);
+    const box = $("sw-answerBox");
+    if (val === problem.a) {
+      const t = stopTimer();
+      box.classList.add("correct");
+      streak++; cleared++;
+      levelTimes.push(t);
+      const base = 10 * (level + 1) * (LEVELS[level].master ? 2 : 1);
+      const par = parTime();
+      const bonus = Math.round(base * Math.max(0, Math.min(1, (par - t) / par)));
+      const pts = base + bonus;
+      score += pts;
+      $("sw-hudScore").textContent = score;
+      $("sw-hudStreak").textContent = streak;
+      goodSound();
+      renderProgress();
+      const speedTxt = bonus > 0 ? " ⚡ " + t.toFixed(1) + "s — speed bonus +" + bonus + "!" : " (" + t.toFixed(1) + "s)";
+      if (cleared >= GOAL) {
+        setFeedback("Correct! +" + pts + speedTxt + " 🎉", "good");
+        setTimeout(showLevelClear, 650);
+      } else {
+        setFeedback(pick(["Correct! +" + pts, "Nailed it! +" + pts, "Exactly right! +" + pts]) + speedTxt, "good");
+        setTimeout(() => newProblem(true), 850);
+      }
+    } else {
+      box.classList.add("wrong");
+      streak = 0; attempts++;
+      $("sw-hudStreak").textContent = streak;
+      badSound();
+      if (attempts >= 3) {
+        stopTimer();
+        setFeedback("The answer was " + problem.a + ". Next one — you got this.", "bad");
+        setTimeout(() => newProblem(true), 1500);
+      } else {
+        setFeedback("I read " + entered + " — not it. Write it again.", "bad");
+        // Clear the pad so a double-tap on Check cannot resubmit the same
+        // reading and burn another attempt; the feedback above still shows
+        // what was read. (Previously the old ink stayed and Check re-checked
+        // it, so one misread could cost two attempts.)
+        wrongClearTimer = setTimeout(() => { box.classList.remove("wrong"); entered = ""; clearInk(); renderAnswer(); }, 500);
+      }
+    }
+  }
+
+  function showLevelClear() {
+    const last = level >= LEVELS.length - 1;
+    const avg = levelTimes.length ? (levelTimes.reduce((a, b) => a + b, 0) / levelTimes.length).toFixed(1) : "—";
+    // Save through the hub's shared top-10 system (same as the other games).
+    try {
+      var swSecs = levelTimes.length ? Math.round(levelTimes.reduce(function(a, b){ return a + b; }, 0)) : 0;
+      msAddScore("mindsprint-top10-math", {name: msName(), score: score, time: swSecs, detail: LEVELS[level].master ? "Master" : ("Level " + (level + 1))});
+    } catch(e){}
+    $("sw-ovTitle").textContent = LEVELS[level].master ? "👑 MASTER LEVEL CLEARED!" : "Level " + (level + 1) + " cleared! 🎉";
+    $("sw-ovText").textContent = (last
+      ? "You finished the hardest level — square roots and all. "
+      : "Five correct. Ready for Level " + (level + 2) + " — " + LEVELS[level + 1].name + "? ")
+      + "Score: " + score + " · average time " + avg + "s per answer.";
+    if (swFree && level === 0) {
+      // Free mode: Level 1 is the free level — show the identical unlock box
+      // with Play Again, and do NOT advance to Level 2 (Dotted Mind pattern).
+      $("sw-ovNext").textContent = "Play Again";
+      $("sw-ovNext").style.display = "block";
+      if (typeof showUnlock === "function") showUnlock("unlock-math"); // paid file has no showUnlock — guard like Dotted
+      swCollapseForUnlock();
+    } else {
+      $("sw-ovNext").textContent = "Next level →";
+      $("sw-ovNext").style.display = last ? "none" : "block";
+    }
+    $("sw-overlay").classList.add("show");
+  }
+  $("sw-ovNext").onclick = () => {
+    $("sw-overlay").classList.remove("show");
+    if (swFree && level === 0) { setLevel(0); } // Play Again: replay free Level 1
+    else { setLevel(level + 1); }
+  };
+  $("sw-ovStay").onclick = () => { $("sw-overlay").classList.remove("show"); cleared = 0; levelTimes = []; renderProgress(); newProblem(false); };
+
+  // Cover Play enters gameplay but does NOT start the round (2026-12-08, Bryan).
+  // The canvas was sized while hidden, so re-fit it now that the game is visible.
+  $("sw-coverPlay").onclick = () => {
+    // Play only ENTERS the gameplay — no countdown, no round (hub cover pattern).
+    $("sw-cover").style.display = "none";
+    $("sw-gameWrap").style.display = "flex";
+    document.body.classList.add("sw-game-tight");
+    document.body.classList.remove("sw-cover-full");
+    fitCanvas();
+  };
+  $("sw-startBtn").onclick = () => {
+    if (started || countingDown) return; // double-tap guard: one countdown per Start
+    $("sw-startBtn").classList.remove("show");
+    setFeedback("Get ready…", "info");
+    runCountdown(() => { beginRound(); setFeedback("Write the whole answer at once!", "info"); });
+  };
+
+  $("sw-btnClear").onclick = () => { entered = ""; clearTimeout(wrongClearTimer); inkConsumed = false; clearInk(); renderAnswer(); };
+  // ---------------- Drawing pad ----------------
+  const canvas = $("sw-pad"), ctx = canvas.getContext("2d");
+  let drawing = false, currentStroke = null, inkStrokes = [], readTimer = null, wrongClearTimer = null, inkConsumed = false;
+
+  // ---------------- Laser swipe effect ----------------
+  // MindSprint candy rainbow: pink, orange, yellow, green, blue, purple.
+  // The trail follows the finger exactly: each segment of a stroke is
+  // coloured by its distance along the stroke, so the rainbow runs along
+  // the writing. While a stroke is live (finger down) its head glows
+  // (shadowBlur + a white-hot core) and the tail fades; once the finger
+  // lifts, the stroke settles into a flat rainbow ribbon with no glow.
+  // Completed strokes live on an offscreen layer (inkCanvas) so a resize
+  // or a new stroke never re-renders them. Recognition only ever reads
+  // inkStrokes (normalized coords), never the pixels, so the effect can
+  // never change a reading. (2026-12-08)
+  const LASER_COLORS = ["#FF2E88", "#FF8A00", "#FFD500", "#00E676", "#00A8FF", "#7C4DFF"];
+  const LASER_CYCLE = 180; // CSS px per full rainbow cycle along a stroke
+  function laserColorAt(dist) {
+    const t = (((dist % LASER_CYCLE) + LASER_CYCLE) % LASER_CYCLE) / LASER_CYCLE * (LASER_COLORS.length - 1);
+    const i = Math.min(LASER_COLORS.length - 2, Math.floor(t)), f = t - i;
+    const a = parseInt(LASER_COLORS[i].slice(1, 3), 16), b = parseInt(LASER_COLORS[i].slice(3, 5), 16), c = parseInt(LASER_COLORS[i].slice(5, 7), 16);
+    const d = parseInt(LASER_COLORS[i + 1].slice(1, 3), 16), e = parseInt(LASER_COLORS[i + 1].slice(3, 5), 16), g = parseInt(LASER_COLORS[i + 1].slice(5, 7), 16);
+    return "rgb(" + Math.round(a + (d - a) * f) + "," + Math.round(b + (e - b) * f) + "," + Math.round(c + (g - c) * f) + ")";
+  }
+  // Draw one stroke (normalized coords) onto a 2D context. `live` draws the
+  // glowing head + fading tail for the stroke under the finger; settled
+  // strokes are flat rainbow. Points convert from normalized coords to CSS
+  // px against the pad's current height (same transform on both canvases).
+  function drawLaserStroke(target, stroke, live) {
+    const r = canvas.getBoundingClientRect();
+    const pts = stroke.map(p => [p[0] / 100 * r.height, p[1] / 100 * r.height]);
+    if (pts.length === 0) return;
+    target.lineCap = "round"; target.lineJoin = "round";
+    if (pts.length === 1) {
+      target.beginPath();
+      target.fillStyle = LASER_COLORS[0];
+      target.shadowColor = live ? LASER_COLORS[0] : "transparent";
+      target.shadowBlur = live ? 14 : 0;
+      target.arc(pts[0][0], pts[0][1], 5.5, 0, Math.PI * 2);
+      target.fill();
+      target.shadowBlur = 0;
+      return;
+    }
+    let dist = 0;
+    const n = pts.length;
+    for (let i = 1; i < n; i++) {
+      const segLen = Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]);
+      const col = laserColorAt(dist);
+      const frac = i / (n - 1); // 0 at the tail, 1 at the head
+      target.beginPath();
+      target.moveTo(pts[i - 1][0], pts[i - 1][1]);
+      target.lineTo(pts[i][0], pts[i][1]);
+      target.lineWidth = 11;
+      target.strokeStyle = col;
+      if (live) {
+        // Tail fades, head stays bright; only the last few segments glow
+        // (shadowBlur on every segment would jank on a phone).
+        target.globalAlpha = 0.35 + 0.65 * frac;
+        if (frac > 0.85) { target.shadowColor = col; target.shadowBlur = 14; }
+        else target.shadowBlur = 0;
+      } else {
+        target.globalAlpha = 1;
+        target.shadowBlur = 0;
+      }
+      target.stroke();
+      // White-hot core on the head segment.
+      if (live && i === n - 1) {
+        target.beginPath();
+        target.moveTo(pts[i - 1][0], pts[i - 1][1]);
+        target.lineTo(pts[i][0], pts[i][1]);
+        target.lineWidth = 4;
+        target.strokeStyle = "rgba(255,255,255,0.9)";
+        target.shadowBlur = 0;
+        target.globalAlpha = 1;
+        target.stroke();
+      }
+      target.globalAlpha = 1;
+      target.shadowBlur = 0;
+      dist += segLen;
+    }
+  }
+  const inkCanvas = document.createElement("canvas");
+  const inkCtx = inkCanvas.getContext("2d");
+  function fitCanvas() {
+    const r = canvas.getBoundingClientRect(), dpr = window.devicePixelRatio || 1;
+    if (r.width < 2 || r.height < 2) return; // hidden (cover on at boot) — sized when revealed by Play
+    canvas.width = Math.round(r.width * dpr); canvas.height = Math.round(r.height * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    inkCanvas.width = canvas.width; inkCanvas.height = canvas.height;
+    inkCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    // Re-render settled strokes onto the offscreen layer after a resize.
+    inkCtx.clearRect(0, 0, r.width, r.height);
+    for (const s of inkStrokes) drawLaserStroke(inkCtx, s, false);
+    redrawPad();
+  }
+  // Redraw saved ink after a resize/orientation change. Previously a resize
+  // wiped the pad silently; ink is stored in normalized coordinates, so it
+  // redraws exactly (normalized x/y = CSS px / pad height * 100).
+  function redrawPad() {
+    const r = canvas.getBoundingClientRect();
+    ctx.clearRect(0, 0, r.width, r.height);
+    if (r.width > 0 && r.height > 0 && inkCanvas.width > 0 && inkCanvas.height > 0) ctx.drawImage(inkCanvas, 0, 0, r.width, r.height);
+    if (currentStroke && currentStroke.length) drawLaserStroke(ctx, currentStroke, true);
+  }
+  window.addEventListener("resize", fitCanvas);
+
+  function padPos(e) {
+    const r = canvas.getBoundingClientRect();
+    // Equal units-per-pixel on BOTH axes (height is the reference). The pad is wider
+    // than it is tall — scaling x and y separately squashes every drawn digit sideways
+    // before the recognizer sees it. That was the "can't read my 5" bug.
+    const nx = ((e.clientX - r.left) / r.height) * 100;
+    const ny = ((e.clientY - r.top) / r.height) * 100;
+    return [nx, ny, e.clientX - r.left, e.clientY - r.top];
+  }
+  function clearPad() { ctx.clearRect(0, 0, canvas.width, canvas.height); }
+  function clearInk() {
+    inkStrokes = [];
+    clearTimeout(readTimer);
+    inkCtx.clearRect(0, 0, canvas.width, canvas.height);
+    clearPad();
+    $("sw-drawHint").style.display = inkStrokes.length ? "none" : "flex";
+  }
+
+  // Read everything on the pad as ONE number. Always shows its best reading.
+  // Returns true when it filled a complete (full-length) answer.
+  // Auto-check rule (Bryan's direction 2026-10-24, no Check button): EVERY
+  // full-length reading auto-checks on the timer, confident or ambiguous —
+  // the game never forces the expected answer, it just judges the best
+  // reading it got. A partial reading only says "keep writing."
+  function readInk() {
+    if (inkStrokes.length === 0) return false;
+    const want = String(problem.a).length;
+    const res = recognizeNumber(inkStrokes, want);
+    if (res.text === "") return false;
+    entered = res.text;
+    renderAnswer();
+    if (res.text.length === want) {
+      setTimeout(checkAnswer, 200);
+      return true;
+    }
+    setFeedback("I read " + res.text + "… keep writing.", "info");
+    return false;
+  }
+  function scheduleRead() {
+    clearTimeout(readTimer);
+    readTimer = setTimeout(() => readInk(), 550);
+  }
+
+  let activePointerId = null;
+  canvas.addEventListener("pointerdown", e => {
+    if (!started) return; // the round hasn't started — tap START first
+    if (drawing) return; // second finger / palm: ignore, do not split the stroke
+    e.preventDefault();
+    try { canvas.setPointerCapture(e.pointerId); } catch (err) { /* capture is best-effort */ }
+    drawing = true; activePointerId = e.pointerId;
+    clearTimeout(readTimer);
+    clearTimeout(wrongClearTimer); // a stale 500ms clear from the last wrong attempt must never wipe new ink mid-stroke
+    // If the ink on the pad was already checked, a new stroke means a fresh try:
+    // wipe the pad so the old writing doesn't pollute the new reading.
+    if (inkConsumed) { clearInk(); inkConsumed = false; }
+    entered = ""; renderAnswer();
+    const [nx, ny, px, py] = padPos(e);
+    currentStroke = [[nx, ny]];
+    redrawPad(); // draws the live dot (laser head) at the touch point
+    $("sw-drawHint").style.display = "none";
+  });
+  canvas.addEventListener("pointermove", e => {
+    if (!drawing || !currentStroke || e.pointerId !== activePointerId) return;
+    e.preventDefault();
+    // Coalesced events are the fast-writing fix: without them the browser
+    // delivers ~one point per frame, so a fast loop becomes a straight chord
+    // that cuts its own curve. Coalesced events recover the points in between.
+    const evts = (typeof e.getCoalescedEvents === "function") ? e.getCoalescedEvents() : [e];
+    for (const ev of evts) {
+      const [nx, ny, px, py] = padPos(ev);
+      currentStroke.push([nx, ny]);
+    }
+    // Redraw the whole live stroke each move: the rainbow runs along the
+    // stroke and the tail fades as the head advances, so the trail has to
+    // be re-rendered, not extended. Settled strokes come back from the
+    // offscreen layer in one drawImage, so this stays fast.
+    redrawPad();
+  });
+  function endStroke(e) {
+    if (!drawing) return;
+    if (e && e.pointerId !== undefined && e.pointerId !== activePointerId) return;
+    drawing = false; activePointerId = null;
+    if (currentStroke && currentStroke.length > 1) {
+      inkStrokes.push(currentStroke);
+      // Settle the stroke: flat rainbow on the offscreen layer, no glow.
+      drawLaserStroke(inkCtx, currentStroke, false);
+    }
+    currentStroke = null;
+    redrawPad();
+    scheduleRead();
+  }
+  canvas.addEventListener("pointerup", endStroke);
+  canvas.addEventListener("pointercancel", endStroke);
+  canvas.addEventListener("lostpointercapture", endStroke);
+  // Belt-and-braces scroll block for browsers that still gesture on touch:
+  // touch-action:none in CSS does the real work; this only fires if a touch
+  // event reaches the canvas, and it must not cancel pointer events.
+  canvas.addEventListener("touchmove", e => { if (drawing) e.preventDefault(); }, { passive: false });
+
+  // ---------------- Sounds ----------------
+  let audioCtx = null;
+  function beep(freq, dur, when, type) {
+    // Hub music gate: countdown beeps and answer blips obey the hub Music toggle.
+    if (typeof window.msMusicIsOn === "function" && !window.msMusicIsOn()) return;
+    try {
+      audioCtx = audioCtx || new (window.AudioContext || window.webkitAudioContext)();
+      const o = audioCtx.createOscillator(), g = audioCtx.createGain();
+      o.type = type || "sine"; o.frequency.value = freq;
+      g.gain.setValueAtTime(0.12, audioCtx.currentTime + when);
+      g.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + when + dur);
+      o.connect(g); g.connect(audioCtx.destination);
+      o.start(audioCtx.currentTime + when); o.stop(audioCtx.currentTime + when + dur);
+    } catch (e) { /* sound is a bonus, never a blocker */ }
+  }
+  function tick() { beep(660, 0.06, 0, "triangle"); }
+  function goodSound() { beep(523, 0.12, 0); beep(784, 0.18, 0.1); }
+  function badSound() { beep(160, 0.2, 0, "sawtooth"); }
+
+  // ---------------- Boot ----------------
+  // ---- Hub wiring: unlock-box pad collapse/restore (Numeral Block pattern) ----
+  // The backup keypad remembers whether it was open, so it comes back exactly as it was.
+  var swKeypadWasOpen = false;
+  function swCollapseForUnlock(){
+    $("sw-drawWrap").style.display = "none";
+    $("sw-controls").style.display = "none";
+    swKeypadWasOpen = $("sw-keypad").classList.contains("open");
+    $("sw-keypad").classList.remove("open");
+    $("sw-keypad").style.display = "none";
+  }
+  function swRestorePlay(){
+    $("sw-drawWrap").style.display = "";
+    $("sw-controls").style.display = "";
+    $("sw-keypad").style.display = "";
+    if (swKeypadWasOpen) $("sw-keypad").classList.add("open");
+  }
+  function swCoverBest(){
+    var bestEl = document.getElementById("sw-coverBest");
+    try {
+      var b = msLoadBoard("mindsprint-top10-math");
+      if (b && b.length && bestEl) bestEl.textContent = "🏆 Best: " + b[0].score + " pts — " + b[0].name;
+    } catch(e){}
+  }
+  window.swShowCover = function(){
+    if(window.msCountdownCancel) window.msCountdownCancel();
+    var c = document.getElementById("sw-cover"), g = document.getElementById("sw-gameWrap");
+    if(c) c.style.display = "";
+    if(g) g.style.display = "none";
+    document.body.classList.remove("sw-game-tight");
+    document.body.classList.add("sw-cover-full");
+    swCoverBest();
+    window.scrollTo(0,0);
+  };
+  window.swStop = function(){
+    cancelCountdown();
+    try { clearInterval(timerInt); } catch(e){}
+    $("sw-overlay").classList.remove("show");
+    closeDropdown();
+    clearInk();
+    waitForStart();
+    document.body.classList.remove("sw-game-tight");
+  };
+
+  fitCanvas();
+  setLevel(0);
+
+  })();
   renderHomeProgress();
 })();
 </script>
@@ -4398,6 +5936,7 @@ loadLevel((function(){ var r = Number(store("mindsprint-resume-numeral")); retur
     if (musicOn) musicStart(); else musicStop();
     syncBtns();
   }
+  window.msMusicIsOn = function(){ return musicOn; };
   window.msMusicBlip = function(high){
     if (!ctx || ctx.state !== 'running' || !musicOn) return;
     tone(high ? 880 : 660, ctx.currentTime, 0.12, 'sine', 0.08);
